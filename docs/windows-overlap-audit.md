@@ -40,7 +40,7 @@ This list intentionally excludes `gstack-health`: its dashboard is distinct from
 ## Preserve explicitly
 
 - Browser runtime and browser workflows: `gstack`, `gstack-browse`, `gstack-open-gstack-browser`, `gstack-qa`, `gstack-qa-only`, `gstack-scrape`, `gstack-skillify`, `gstack-pair-agent`, `gstack-setup-browser-cookies`, `gstack-canary`, and `gstack-benchmark`. Do not run browser or cookie tools during this adaptation.
-- Design tools: `gstack-design-consultation`, `gstack-design-html`, `gstack-design-review`, `gstack-design-shotgun`, `gstack-plan-design-review`, `gstack-devex-review`, `gstack-plan-devex-review`, `gstack-diagram`, `interface-craft`, and `animation-vocabulary`.
+- Design tools: `gstack-design-consultation`, `gstack-design-html`, `gstack-design-review`, `gstack-design-shotgun`, `gstack-plan-design-review`, `gstack-devex-review`, `gstack-plan-devex-review`, `gstack-diagram`, and `animation-vocabulary`.
 - Security/scope helpers: `gstack-careful`, `gstack-freeze`, `gstack-unfreeze`, `gstack-guard`, and `gstack-cso`. Do not execute their procedures or alter permission/security configuration.
 - All non-allowlisted skills, including domain/TDD/oracle/review/diagnosis/finalization owners, remain byte-for-byte unchanged unless a later source mapping identifies an authorized minimal binding repair.
 - Existing models, providers, credentials, permissions, security settings, and default configuration remain unchanged. Do not read auth files or session/history stores.

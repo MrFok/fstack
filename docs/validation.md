@@ -12,8 +12,14 @@ Validated with the installed Codex CLI 0.162.1 on Windows and PowerShell 7. Sour
 - PowerShell scripts parse; the bundled Codex skill validator accepts all four assembled entrypoints.
 - Live local installation: four entry directories installed, nine allowlisted gstack directories backed up externally, and 96 other skill entry files verified unchanged. All 54 inventoried original gstack entry hashes match in their active or backed-up locations. Rollback preview reports no conflicts.
 
-No model turns, native child-agent runs, paid evaluations, broad performance benchmarks, real-app/browser journeys, automatic merge, or deployment were performed. Child inheritance is documented, not live-tested; in-process execution remains the default. No tier was chosen during installation, and no profile or selection file was created in the real Codex home. Default user configuration was not read or edited.
+Initial installation and fixture validation used no model turns. No tier was chosen during installation; tier selection is a separate local step. Default model/provider/security configuration was not edited.
 
-The current conversation's skill catalog may be a snapshot. Installing files does not prove fresh desktop/CLI discovery or activation. Refresh/restart and explicit invocation are still required as applicable to the host. Existing custom roles, models, credentials, permissions, security configuration, browser/design files, and unrelated settings were preserved.
+## Fresh CLI smoke
+
+One later user-approved model turn checked help and a read-only investigation of a two-line fixture. Fresh discovery found all four entries enabled, and ephemeral-thread metadata reported high effort. The help explained medium-to-high mapping; the workflow read the real fixture and returned its two literal lines and count. Protected configuration, installed skill files, fixture files, and tracked source matched their before-run fingerprints.
+
+PowerShell reads failed in that session; a Node file-read fallback succeeded. This establishes the small read-only flow, not general shell or browser-driver support. No child-agent run, paid evaluation matrix, broad benchmark, real-app/browser journey, merge, or deployment was performed. Child effort remains unverified. CLI profile use does not establish desktop activation or change an existing chat.
+
+Local tier state, model/provider identity, usage details, and raw runtime artifacts are not part of the shared source. Existing custom roles, models, credentials, permissions, security configuration, browser/design files, and unrelated settings were preserved.
 
 Fixtures, diagnostic outputs, machine bindings, and transaction manifests stay local and outside version control. Re-run the deterministic checks after source or adapter changes; this record does not turn unperformed real-world checks into passes.

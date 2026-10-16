@@ -1,0 +1,40 @@
+# Core skills
+
+This working set comes from the inspected local skill inventory. Usage frequency has not been measured, so the list is grouped by responsibility rather than ranked. Authors, sources, and license status are in [CREDITS.md](CREDITS.md).
+
+## Entry points
+
+| Skill | Purpose |
+|---|---|
+| `poteto-mode` | Choose a workflow and carry the task through its evidence and checks. |
+| `poteto-help` | Explain the workflow without starting work. |
+| `setup-pstack` | Choose the configured effort tier. |
+| `correct` | Prevent a demonstrated recurring mistake. |
+
+These entry points and the [shared workflows](../docs/workflows.md) are tracked in this repo. Registration and invocation are described in [installation](../docs/installation.md).
+
+## Engineering fundamentals
+
+| Skill | Use it for |
+|---|---|
+| `engineering-gate` | Scope, acceptance criteria, risks, and a proportional verification plan. |
+| `domain-modeling` | Precise terms, domain relationships, and decisions worth recording. |
+| `codebase-design` | Module shape, interfaces, and test seams. |
+| `tdd` | Behavioral failing-test, implementation, and refactoring slices. |
+| `diagnosing-bugs` | A tight reproduction loop and causal investigation. |
+| `finalize-change` | The complete change, requested behavior, standards, and proof. |
+| `code-review` | A fixed comparison reviewed against standards and the originating spec. |
+| `oracle-testing` | Implementation-blind conformance tests from an approved basis. |
+
+These are retained local skills, not duplicate libraries bundled in this repository. The active implementation checks its required [owner bindings](../adapters/codex/owners.json) before installation.
+
+## Research, writing, and verification
+
+| Skills | Use them for |
+|---|---|
+| `research` | Primary-source investigation and supporting evidence. |
+| `writing-for-agents` | Instructions that agents can follow. |
+| `deslop`, `no-ai-slop` | Scoped code cleanup and direct prose. |
+| `browse`, `qa`, `qa-only` | Real user journeys, screenshots, and defect evidence. |
+
+Select a skill for the work it adds. An entry in this inventory does not prove its driver works in every environment.

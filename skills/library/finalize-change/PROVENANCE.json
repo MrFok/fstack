@@ -1,0 +1,12 @@
+{
+  "name": "finalize-change",
+  "author": "Not attributed (local custom)",
+  "license": "Private-repository permission only",
+  "source": "local-custom",
+  "reference_revision": null,
+  "upstream_path": null,
+  "entrypoint": "SKILL.md",
+  "copy": "installed local snapshot; UTF-8/LF normalized; machine-specific/private references sanitized when present",
+  "redistribution_basis": "User-authorized inclusion in this existing private repository; no public license or external provenance asserted",
+  "sanitization_count": 0
+}

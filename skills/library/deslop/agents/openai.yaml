@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deslop Change"
+  short_description: "Remove AI-style slop from the current change"
+  default_prompt: "Use $deslop to clean AI-style slop from the current scoped change without altering behavior."

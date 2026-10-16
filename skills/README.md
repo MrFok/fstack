@@ -38,7 +38,7 @@ These are retained local execution owners. The redistributable source snapshots 
 | `deslop`, `no-ai-slop` | Scoped code cleanup and direct prose. |
 | `browse`, `qa`, `qa-only` | Real user journeys, screenshots, and defect evidence. |
 
-The [complete source inventory](LIBRARY.md) lists all 69 bundled skill directories, dependencies, attribution and exclusions. These snapshots are reference source; the installer activates only the five entry points above.
+The [complete source inventory](LIBRARY.md) lists all 73 bundled skill directories, dependencies, attribution and exclusions. These snapshots are reference source; the installer activates only the five entry points above.
 
 Select a skill for the work it adds. An entry in this inventory does not prove its driver works in every environment.
 

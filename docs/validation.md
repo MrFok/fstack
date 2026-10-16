@@ -32,7 +32,7 @@ Desktop skill-picker visibility remains unverified. The documented desktop route
 
 ## Source library and Comment Sicko integration
 
-The source library validator checks 69 directories, all 241 published source hashes, 207 license/notice/provenance files, 27 recorded non-confidential exclusions, deduplication and local Markdown closure. Compiled browser runtimes, host-managed content, plugin caches, private content and ownership-uncertain skills are excluded. This is source coverage, not portable runtime proof.
+The source library validator checks 73 directories, all 250 published source hashes, 219 license/permission/notice/provenance files, 23 recorded non-confidential exclusions, deduplication and local Markdown closure. Compiled browser runtimes, host-managed content, plugin caches, private content and ownership-uncertain skills are excluded. This is source coverage, not portable runtime proof.
 
 Six isolated local Git tests cover exact changed-file scope, traversal/unchanged/vendor/generated/non-code rejection, staged plus unstaged diff pinning, untracked code inclusion, legal text retention, review/change authority metadata, and zero file mutation. Static policy checks cover the strict deletion baseline, five keep categories, safety-suppression flags, one rejected-report retry and behavioral proof. These tests do not measure LLM judgment or prove a fresh independent reviewer ran. The shared policy and no-comments wrapper are linked from the three code-change playbooks and the mode adapter. No additional model turns, benchmarks or paid evaluation matrix were run.
 
@@ -49,3 +49,9 @@ An isolated harmless marker staged in Git but removed from the working copy pass
 The corrected scanner checked all 524 files in published commit 379f22238c758f86dd65cd7e3b74d93e7be99bb4, tree 14bd872097c521cdf7228effe615d0fda2d29944, with no prohibited-content findings. This is no evidence of a leak in that commit; the earlier scan method was insufficient. The scanner reports the exact snapshot identity and checks bounded patterns plus local-only markers, not every possible secret format.
 
 The comment-scope helper is explicitly working-tree-only against HEAD and rejects clean committed files. The adapter now directs committed/base-branch reviews to read-only Git diff/file tools with exact resolved base and target commits. Review-only still authorizes no edits.
+
+## Resolved source-library additions
+
+Added the actual installed engineering-gate, finalize-change, no-ai-slop and deslop source snapshots without changing their active installations. The two custom skills use explicit private-repository permission records, with no personal author attribution, invented external source or public license. The two upstream-derived adaptations preserve Peter Yang and Cursor MIT notices and pinned original source/license fingerprints. The installed no-ai-slop instruction and eval changes, and the more extensive deslop rewrite, are documented rather than overwritten to manufacture an exact upstream match.
+
+Nine additional source files and twelve attribution/permission files bring the library to 73 directories and 250 source files. All four additions passed the private-marker and personal-path checks without needing replacements; packaging caches were excluded. Seventeen uncertain provenance cases remain excluded. No extra entry points were installed and no models, providers, credentials, permissions or security configuration were changed by these source-only additions.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EngineeringGate"
+  short_description: "Pre-implementation engineering gate for code changes"
+  default_prompt: "Run the engineering gate before implementing this change."

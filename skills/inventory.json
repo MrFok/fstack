@@ -83,6 +83,34 @@
       "omitted": []
     },
     {
+      "name": "deslop",
+      "author": "Cursor",
+      "license": "MIT",
+      "source": "https://github.com/cursor/plugins",
+      "reference_revision": "99743e9c151c8537cbbf1f98bb38f34ef3368453",
+      "upstream_path": "cursor-team-kit/skills/deslop",
+      "copy": "installed local snapshot; local adaptation retained; UTF-8/LF normalized",
+      "source_comparison": "Substantially rewritten local adaptation: scoped VCS handling and explicit guardrails; overlaps the original comments, defensive-check, type-escape, local-style and concise-summary guidance. Not an exact upstream copy.",
+      "upstream_skill_sha256": "2f7b7def74af7ed11f5b44b4d32f0f91fca8c5d1f92bf2171e8d12fd33a0f810",
+      "sanitization_count": 0,
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "a6230c709b03d08247801521d340d1232066c0717e5d993428bc3268000d4c74",
+          "published_sha256": "2d66d153ab49283cbeb8e8cd42d4e11983daf48f5493e9ee4f87ff5df4464211"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d20371ceb750dac78a8baa42cbf19d49f9eee1650a97dd90eac72470e0e353c7",
+          "published_sha256": "d20371ceb750dac78a8baa42cbf19d49f9eee1650a97dd90eac72470e0e353c7"
+        }
+      ],
+      "omitted": [],
+      "upstream_version": "1.2.0",
+      "upstream_license_path": "cursor-team-kit/LICENSE",
+      "upstream_license_sha256": "702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0"
+    },
+    {
       "name": "diagnosing-bugs",
       "author": "Matt Pocock",
       "license": "MIT",
@@ -137,6 +165,98 @@
           "path": "SKILL.md",
           "source_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
           "published_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "engineering-gate",
+      "author": "Not attributed (local custom)",
+      "license": "Private-repository permission only",
+      "source": "local-custom",
+      "reference_revision": null,
+      "upstream_path": null,
+      "entrypoint": "engineering-gate/SKILL.md",
+      "copy": "installed local snapshot; UTF-8/LF normalized; machine-specific/private references sanitized when present",
+      "redistribution_basis": "User-authorized inclusion in this existing private repository; no public license or external provenance asserted",
+      "sanitization_count": 0,
+      "files": [
+        {
+          "path": "engineering-gate/agents/openai.yaml",
+          "source_sha256": "9fca720edc7f2e0bb762b8794250286c01031d06c6ae4ebac8c0e0d113474a7c",
+          "published_sha256": "9fca720edc7f2e0bb762b8794250286c01031d06c6ae4ebac8c0e0d113474a7c"
+        },
+        {
+          "path": "engineering-gate/references/engineering-standards.md",
+          "source_sha256": "910b70e9b672ac47eadb8b56c55ab262ea2c5dbf1f46104a5034117eb4245856",
+          "published_sha256": "910b70e9b672ac47eadb8b56c55ab262ea2c5dbf1f46104a5034117eb4245856"
+        },
+        {
+          "path": "engineering-gate/references/workflow-routing.md",
+          "source_sha256": "db0b955606e652b27aeb2613f9d17e6f040c29abd20210daa2b25e9f1cf727bb",
+          "published_sha256": "db0b955606e652b27aeb2613f9d17e6f040c29abd20210daa2b25e9f1cf727bb"
+        },
+        {
+          "path": "engineering-gate/SKILL.md",
+          "source_sha256": "6a19febfd9f9125e3e54de7b69d2617bb336c3ac5ec287ade021772f2a3dc7b4",
+          "published_sha256": "6a19febfd9f9125e3e54de7b69d2617bb336c3ac5ec287ade021772f2a3dc7b4"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "__MACOSX/._engineering-gate",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/._.DS_Store",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/._agents",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/._references",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/._SKILL.md",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/agents/._openai.yaml",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/references/._engineering-standards.md",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "__MACOSX/engineering-gate/references/._workflow-routing.md",
+          "reason": "packaging/cache or symlink"
+        },
+        {
+          "path": "engineering-gate/.DS_Store",
+          "reason": "packaging/cache or symlink"
+        }
+      ]
+    },
+    {
+      "name": "finalize-change",
+      "author": "Not attributed (local custom)",
+      "license": "Private-repository permission only",
+      "source": "local-custom",
+      "reference_revision": null,
+      "upstream_path": null,
+      "entrypoint": "SKILL.md",
+      "copy": "installed local snapshot; UTF-8/LF normalized; machine-specific/private references sanitized when present",
+      "redistribution_basis": "User-authorized inclusion in this existing private repository; no public license or external provenance asserted",
+      "sanitization_count": 0,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d6905917ef1420755de9639073c6879c07a479797771925631af9d20eb4cd36c",
+          "published_sha256": "a9f838d868431e9067369e3eb5e9d59675f77fa7ad910b51e82617a26bbdf0cb"
         }
       ],
       "omitted": []
@@ -1693,6 +1813,35 @@
       "omitted": []
     },
     {
+      "name": "no-ai-slop",
+      "author": "Peter Yang",
+      "license": "MIT",
+      "source": "https://github.com/petergyang/no-ai-slop",
+      "reference_revision": "000650b156983f5159695b441477f4e63b25dc85",
+      "upstream_path": "skills/no-ai-slop",
+      "copy": "installed local snapshot; local adaptation retained; UTF-8/LF normalized",
+      "source_comparison": "SKILL.md has one revised editing instruction; eval.md adds a direct self-check item to the final-read list and renumbers it. Both local adaptations are preserved, not claimed byte-identical to upstream.",
+      "upstream_skill_sha256": "992b365f51a2f62cf4c1c5ed22049a9ee551dfea677550c1a72b371c0ceadd62",
+      "sanitization_count": 0,
+      "files": [
+        {
+          "path": "eval.md",
+          "source_sha256": "d0625b5ab63aef355130bcc06d7c93a05bbb0279ab9d9bcf5fbd4176752f1c48",
+          "published_sha256": "d0625b5ab63aef355130bcc06d7c93a05bbb0279ab9d9bcf5fbd4176752f1c48"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "16719efd6dc6fe5978be7f6db41a474ca246970e5014acc057e29d7bfbd63b0e",
+          "published_sha256": "16719efd6dc6fe5978be7f6db41a474ca246970e5014acc057e29d7bfbd63b0e"
+        }
+      ],
+      "omitted": [],
+      "upstream_eval_sha256": "8ad8d83ed1abe7fc054ad74966bfca64fc182bc71f59d701b24b962c39d11ad7",
+      "upstream_version": "1.0.6",
+      "upstream_license_path": "LICENSE",
+      "upstream_license_sha256": "b7a7fe370cc4c9e974528c7cea7841cf8ac886bc9ed947edb11b289441fba4a8"
+    },
+    {
       "name": "prototype",
       "author": "Matt Pocock",
       "license": "MIT",
@@ -2090,19 +2239,7 @@
       "reason": "source/license ownership not established; retained locally only"
     },
     {
-      "name": "deslop",
-      "reason": "source/license ownership not established; retained locally only"
-    },
-    {
-      "name": "engineering-gate",
-      "reason": "source/license ownership not established; retained locally only"
-    },
-    {
       "name": "evaluation-harness",
-      "reason": "source/license ownership not established; retained locally only"
-    },
-    {
-      "name": "finalize-change",
       "reason": "source/license ownership not established; retained locally only"
     },
     {
@@ -2119,10 +2256,6 @@
     },
     {
       "name": "logging-best-practices",
-      "reason": "source/license ownership not established; retained locally only"
-    },
-    {
-      "name": "no-ai-slop",
       "reason": "source/license ownership not established; retained locally only"
     },
     {

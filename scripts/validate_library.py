@@ -10,16 +10,27 @@ def validate():
     inventory = json.loads((ROOT / "skills/inventory.json").read_text(encoding="utf-8-sig"))
     library = ROOT / "skills/library"
     names = [entry["name"] for entry in inventory["included"]]
-    assert len(names) == len(set(names)) == 69
+    assert names and len(names) == len(set(names))
     assert {p.name for p in library.iterdir()} == set(names)
     count = 0
     for entry in inventory["included"]:
         directory = library / entry["name"]
-        assert entry["source"] in ("https://github.com/mattpocock/skills", "https://github.com/garrytan/gstack")
-        assert entry["license"] == "MIT" and len(entry["reference_revision"]) == 40
-        expected = {f["path"] for f in entry["files"]} | {"LICENSE", "NOTICE.md", "PROVENANCE.json"}
+        if entry["source"] == "local-custom":
+            assert entry["name"] in {"engineering-gate", "finalize-change"}
+            assert entry["author"] == "Not attributed (local custom)"
+            assert entry["license"] == "Private-repository permission only"
+            assert entry["reference_revision"] is None
+            assert not (directory / "LICENSE").exists()
+            assert "No public redistribution license" in (directory / "PERMISSION.md").read_text(encoding="utf-8-sig")
+            terms = "PERMISSION.md"
+        else:
+            assert entry["source"] in {"https://github.com/mattpocock/skills", "https://github.com/garrytan/gstack", "https://github.com/petergyang/no-ai-slop", "https://github.com/cursor/plugins"}
+            assert entry["license"] == "MIT" and len(entry["reference_revision"]) == 40
+            assert "Permission is hereby granted" in (directory / "LICENSE").read_text(encoding="utf-8-sig")
+            terms = "LICENSE"
+        expected = {f["path"] for f in entry["files"]} | {terms, "NOTICE.md", "PROVENANCE.json"}
         assert {p.relative_to(directory).as_posix() for p in directory.rglob("*") if p.is_file()} == expected
-        assert "Permission is hereby granted" in (directory / "LICENSE").read_text(encoding="utf-8-sig")
+        assert (directory / entry.get("entrypoint", "SKILL.md")).is_file()
         assert entry["author"] in (directory / "NOTICE.md").read_text(encoding="utf-8-sig")
         assert "installed local snapshot" in (directory / "PROVENANCE.json").read_text(encoding="utf-8-sig")
         for file in entry["files"]:

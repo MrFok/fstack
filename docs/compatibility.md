@@ -6,7 +6,7 @@ Official [configuration documentation](https://learn.chatgpt.com/docs/config-fil
 
 Official [subagent documentation](https://learn.chatgpt.com/docs/agent-configuration/subagents) says children inherit model and effort when nothing overrides them; explicit agent defaults/custom files can change that, and selecting a different model can use its default effort. Live child spawning is not part of cheap fixture validation. The adapter defaults to in-process work; it does not advertise a child-effort guarantee from a profile label or change existing custom roles.
 
-Desktop activation is unverified. Installed skills become discoverable according to the host's refresh behavior; the four `agents/openai.yaml` policy files disable implicit invocation. Invoke explicitly after refreshing/restarting as appropriate. An installed profile does not change a running chat. Do not infer model support for a reasoning value from TOML parsing alone.
+Desktop activation is unverified. Installed skills become discoverable according to the host's refresh behavior; the five `agents/openai.yaml` policy files disable implicit invocation. Invoke explicitly after refreshing/restarting as appropriate. An installed profile does not change a running chat. Do not infer model support for a reasoning value from TOML parsing alone.
 
 Retained owner references are checked locally, including direct Markdown reference closure. Existence does not establish runtime driver compatibility. Browser/app journeys, real-project regressions, paid model quality evaluation, and native child behavior must be reported as unperformed until actually exercised within scope.
 

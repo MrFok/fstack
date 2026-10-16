@@ -10,6 +10,7 @@ This working set comes from the inspected local skill inventory. Usage frequency
 | `poteto-help` | Explain the workflow without starting work. |
 | `setup-pstack` | Choose the configured effort tier. |
 | `correct` | Prevent a demonstrated recurring mistake. |
+| `no-comments` | Run the strict scoped Comment Sicko pass before final code review. |
 
 These entry points and the [shared workflows](../docs/workflows.md) are tracked in this repo. Registration and invocation are described in [installation](../docs/installation.md).
 
@@ -26,7 +27,7 @@ These entry points and the [shared workflows](../docs/workflows.md) are tracked 
 | `code-review` | A fixed comparison reviewed against standards and the originating spec. |
 | `oracle-testing` | Implementation-blind conformance tests from an approved basis. |
 
-These are retained local skills, not duplicate libraries bundled in this repository. The active implementation checks its required [owner bindings](../adapters/codex/owners.json) before installation.
+These are retained local execution owners. The redistributable source snapshots are bundled in the [library](library/); ownership-uncertain entries remain local only. The active implementation checks its required [owner bindings](../adapters/codex/owners.json) before installation.
 
 ## Research, writing, and verification
 
@@ -37,4 +38,8 @@ These are retained local skills, not duplicate libraries bundled in this reposit
 | `deslop`, `no-ai-slop` | Scoped code cleanup and direct prose. |
 | `browse`, `qa`, `qa-only` | Real user journeys, screenshots, and defect evidence. |
 
+The [complete source inventory](LIBRARY.md) lists all 69 bundled skill directories, dependencies, attribution and exclusions. These snapshots are reference source; the installer activates only the five entry points above.
+
 Select a skill for the work it adds. An entry in this inventory does not prove its driver works in every environment.
+
+The separate [pstack catalog](PSTACK-CATALOG.md) lists all 54 pinned upstream skills and their coverage status. Use it to match a demonstrated gap after checking existing owners; it installs nothing.

@@ -10,3 +10,17 @@ Updates are deliberate source changes, not unattended installation or a schedule
 6. On each device, retain an external local transaction backup. Roll back the previous adapter transaction, install the reviewed package, and verify preserved skill hashes. Resolve later edits explicitly; never overwrite them. Local machine bindings and evidence do not get committed.
 
 Repository publication alone does not synchronize installation across devices. Clone the reviewed source and apply the supported adapter locally. Mac remains deferred until a real adapter and proportionate tests exist.
+
+## Check upstream without adopting it
+
+A weekly read-only upstream check is a proposed maintenance cadence, not an installed scheduler. No automation, new credentials or update daemon is configured here. A check would compare the current official upstream head with the last checked head and report relevant changes; it would not install them or advance the adopted source pin.
+
+Keep three records distinct:
+
+- **Adopted adaptation pin:** `upstream.lock.json` identifies the original pstack files actually used for the maintained core/adapters. Advance it only after reviewing and integrating the relevant changes, with updated mappings, hashes and checks.
+- **Catalog reference pin:** `skills/pstack-catalog.json` identifies the definitions the descriptions/status table refers to. Updating the catalog alone does not mean its workflows were adapted or installed. The current validator requires the catalog and adaptation to share their baseline; an intentional future divergence needs explicit separate labels and validation changes.
+- **Last checked upstream head:** a dated check record would say what upstream revision was inspected, relevant differences, and what remains unadopted. No such ongoing check record is maintained yet. A later check date or head must never replace adopted provenance merely to look current.
+
+Library `PROVENANCE.json` files identify reference revisions for installed local snapshots and explicitly do not assert byte identity with upstream. Published hashes in the inventory identify the actual bundled files.
+
+Use the [reference-only catalog](../skills/PSTACK-CATALOG.md) to match a concrete missing capability after checking current owners. Propose a focused review PR only for useful uncovered changes; do not import every upstream addition. Cheap checks precede promotion. Publishing the reviewed revision and applying it on an authorized Windows device are separate steps, each retaining rollback evidence. The catalog is not automatically loaded as a skill.

@@ -12,3 +12,5 @@ Read the [principles](../core/principles.md), then choose one workflow. Reuse it
 | [Correction](../core/correction.md) | A demonstrated recurring mistake prevented through structure or enforcement. |
 
 The [verification contract](../core/verification.md) covers the artifact, health check, user action, observed result, side effects, and cleanup. Report an unavailable driver or missing proof as a gap.
+
+The [Comment Sicko pass](../core/comment-review.md) runs on scoped changed code before final review of a feature, bug fix or refactor. Review-only tasks receive findings without edits. The [pstack comparison](pstack-comparison.md) records the original source, host adaptations and remaining gaps.

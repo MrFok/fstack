@@ -2,7 +2,7 @@
 
 ## Included in this repository
 
-Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack) informed the shared principles, playbooks, correction workflow, and four entry points. It is [MIT licensed](../LICENSE). The original revision, file hashes, and adaptation notes are in [provenance](../docs/provenance.md) and [upstream.lock.json](../upstream.lock.json).
+Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack) informed the shared principles, playbooks, correction workflow, and five entry points. It is [MIT licensed](../LICENSE). The original revision, file hashes, and adaptation notes are in [provenance](../docs/provenance.md) and [upstream.lock.json](../upstream.lock.json).
 
 | Included skill or workflow | Original source | Author | License |
 |---|---|---|---|
@@ -10,13 +10,14 @@ Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c15
 | `poteto-mode`, principles, investigation, bug fix, feature, refactoring | [Mode and playbooks](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/poteto-mode) | Lauren Tan | MIT |
 | Review workflow | [Interrogate](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/interrogate) | Lauren Tan | MIT |
 | `poteto-help` | [Help](https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/poteto-help/SKILL.md) | Lauren Tan | MIT |
+| `no-comments`, Comment Sicko | [Original skill and agent](../docs/pstack-comparison.md#comment-sicko-adaptation) | Lauren Tan | MIT |
 | `correct` | [Correct](https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/correct/SKILL.md) | Lauren Tan | MIT |
 
 Local workflow choices and integration changes are maintained for Ricky Fok's harness. Original notices remain with the installed entry files.
 
-## Referenced local skills
+## Bundled and retained skills
 
-These libraries remain outside this repository. Installed copies may include local changes; the links identify the upstream project, not a claim that the installed copy matches its current release.
+The [source library](LIBRARY.md) contains 24 Matt Pocock and 45 retained gstack skill directories, with local dependencies and reference files. Each carries LICENSE, NOTICE.md and PROVENANCE.json; [inventory.json](inventory.json) records source and published hashes. Installed copies may include local changes; upstream links are attribution, not a claim of identity to current upstream.
 
 | Skill | Upstream author and source | License |
 |---|---|---|
@@ -34,4 +35,4 @@ The local engineering standards reference cites [Google Engineering Practices](h
 
 For the five unrecorded skills, inspection covered their frontmatter, UI metadata, supporting references, source/package manifests, notices, license files, relevant Git checkout markers, and the global installer source lock. No author/source/license record or Git checkout was found, and the installer lock has no entries for them. Private chat and session history were not used to infer authorship.
 
-Unrecorded provenance is a limitation, not an implied license grant. Verify it before redistributing a retained local skill. No additional local skill source or assets are bundled by this inventory.
+Unrecorded provenance is a limitation, not an implied license grant. Verify it before redistributing a retained local skill. The source library excludes those unrecorded skills, host-managed content, plugin caches, private content and compiled runtime artifacts. See the complete inclusion/exclusion record in [LIBRARY.md](LIBRARY.md).

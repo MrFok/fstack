@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "author": "Lauren Tan",
+  "license": "MIT",
+  "revision": "99743e9c151c8537cbbf1f98bb38f34ef3368453",
+  "version": "0.15.25",
+  "catalog_only": true,
+  "entries": [
+    {
+      "name": "architect",
+      "description": "Sketch types, interfaces and module structure before implementation.",
+      "status": "covered (partial)",
+      "coverage": "Retained codebase-design owner; original interactive architect loop is not installed.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/architect/SKILL.md",
+      "source_sha256": "31f8e97a52bfa5432edd61f68ade2a8632ef0bacbc2d2a6802d7a0e6821944ac"
+    },
+    {
+      "name": "arena",
+      "description": "Compare parallel candidate solutions, choose a base and combine strengths.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/arena/SKILL.md",
+      "source_sha256": "ed72f6c132b1ce3974d949581d0adc5dade424fe20793ac3b4c4fae22ecb9354"
+    },
+    {
+      "name": "automate-me",
+      "description": "Draft or refresh a personal mode skill from working preferences and optional transcript evidence.",
+      "status": "not installed",
+      "coverage": "Separate read-only assessment; no installation or personal-mode generation by this catalog.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/automate-me/SKILL.md",
+      "source_sha256": "30b35f3628c4fd8c11af0ada06d14cdc3b28901810caca2480f627d4d21acfbe"
+    },
+    {
+      "name": "benchmark-checklist",
+      "description": "Check that a performance measurement is relevant, repeatable and measures the intended work.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/benchmark-checklist/SKILL.md",
+      "source_sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0"
+    },
+    {
+      "name": "blast-radius",
+      "description": "Identify downstream breakage risks and prove a critical safety fact with real execution.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/blast-radius/SKILL.md",
+      "source_sha256": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436"
+    },
+    {
+      "name": "bro",
+      "description": "Restate the previous message in plain language.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/bro/SKILL.md",
+      "source_sha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb"
+    },
+    {
+      "name": "correct",
+      "description": "Prevent recurring mistakes through structure, types, lint or regression checks.",
+      "status": "adapted",
+      "coverage": "Codex entry: adapters/codex/skills/correct; fixed-effort and authorization constraints apply.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/correct/SKILL.md",
+      "source_sha256": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba"
+    },
+    {
+      "name": "create-verification-skill",
+      "description": "Create a project-local driver that verifies the app as a user would.",
+      "status": "not installed",
+      "coverage": "Assessment/proposal only; no implementation authorized by this catalog.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/create-verification-skill/SKILL.md",
+      "source_sha256": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694"
+    },
+    {
+      "name": "figure-it-out",
+      "description": "Build an auditable hypothesis-driven playbook when no narrower workflow fits.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/figure-it-out/SKILL.md",
+      "source_sha256": "bdb23cdbd82a1e6af094b495691c832a6f7f3ab9706ba9edbeb664ef51a726e1"
+    },
+    {
+      "name": "how",
+      "description": "Explain architecture, runtime flow, placement and ownership from code evidence.",
+      "status": "covered (partial)",
+      "coverage": "Investigation playbook and repository evidence; no standalone upstream how driver.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/how/SKILL.md",
+      "source_sha256": "08a00079bb15b4258874ac3ff62d4ca7e94350ffedb521d0fd296dc9dd21904e"
+    },
+    {
+      "name": "in-your-own-words",
+      "description": "Restate the user's goal and problem before proceeding.",
+      "status": "covered (partial)",
+      "coverage": "Playbook scope/acceptance preparation; no standalone restatement entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/in-your-own-words/SKILL.md",
+      "source_sha256": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad"
+    },
+    {
+      "name": "interrogate",
+      "description": "Challenge a change with independent review angles and lead judgment.",
+      "status": "adapted (partial)",
+      "coverage": "core/playbooks/review.md and retained review owners; no full multi-model panel.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/interrogate/SKILL.md",
+      "source_sha256": "a16dfe179005abc22a4651b82f25b0c8ab953284276efe4e6dc341958fb63647"
+    },
+    {
+      "name": "ketchup",
+      "description": "Catch the user up on chat changes and decisions needing attention.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/ketchup/SKILL.md",
+      "source_sha256": "47b3fb0d5626a40fcb3bd016e68f1cb3d2d313351183e8f6c05d4c7abd76e665"
+    },
+    {
+      "name": "maintain-verification-skill",
+      "description": "Audit project verification instructions and feature coverage against the live app.",
+      "status": "not installed",
+      "coverage": "Assessment/proposal only; no implementation authorized by this catalog.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/maintain-verification-skill/SKILL.md",
+      "source_sha256": "515c0eaa054b3f6be1b1fb06f2c2f173c80fddb58bbcac57576f89c479bc68e8"
+    },
+    {
+      "name": "make-bot-ui",
+      "description": "Create a webhook-triggered Grok Bot UI with a server-held sender key and optional Tailscale exposure.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/make-bot-ui/SKILL.md",
+      "source_sha256": "3624c8ef16cf2e48deb2a4049e72c6962a9431c8d6c6af90e7bd7ea0375224ec"
+    },
+    {
+      "name": "no-comments",
+      "description": "Run Comment Sicko, fix accepted findings and offer structural encodings for constraints.",
+      "status": "adapted",
+      "coverage": "Codex entry: adapters/codex/skills/no-comments; fixed-effort and authorization constraints apply.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/no-comments/SKILL.md",
+      "source_sha256": "078ecfe224eafbb017f6476870612838bf6dbe38c0b697e12f0c887d0313f17e"
+    },
+    {
+      "name": "poteto-help",
+      "description": "Explain setup and select an appropriate skill, playbook or principle.",
+      "status": "adapted",
+      "coverage": "Codex entry: adapters/codex/skills/poteto-help; fixed-effort and authorization constraints apply.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/poteto-help/SKILL.md",
+      "source_sha256": "1b0645c25200a19e5863583e117bad684b1b79ba8434823ebf4f6bbcc61e8a75"
+    },
+    {
+      "name": "poteto-mode",
+      "description": "Apply the author's engineering style and route a task through its workflow.",
+      "status": "adapted",
+      "coverage": "Codex entry: adapters/codex/skills/poteto-mode; fixed-effort and authorization constraints apply.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/poteto-mode/SKILL.md",
+      "source_sha256": "c5e6b605f46e5d9fbab31afa7a99d3d50680f2180d1fdfae3a924901bc52d99a"
+    },
+    {
+      "name": "principle-attack-the-premise",
+      "description": "After repeated failures sharing a premise, test that premise directly.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-attack-the-premise/SKILL.md",
+      "source_sha256": "6a932884daad4aa189e9b5d1665226bbc75621d4d2a398fd4003bebd382f4599"
+    },
+    {
+      "name": "principle-boundary-discipline",
+      "description": "Validate at external boundaries and keep domain logic separate.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-boundary-discipline/SKILL.md",
+      "source_sha256": "62ac2862c2caa22dd14531f51c9c6bb445ceb198ca98a687e25b4d47c1f10a28"
+    },
+    {
+      "name": "principle-build-the-lever",
+      "description": "Create a repeatable tool that performs or proves nontrivial work.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-build-the-lever/SKILL.md",
+      "source_sha256": "3434b0ad0c640c6f1d7960be7a8986c3bcdc14e26060360dec29903df60074ff"
+    },
+    {
+      "name": "principle-encode-lessons-in-structure",
+      "description": "Turn repeated corrections into enforceable structure rather than more prose.",
+      "status": "covered",
+      "coverage": "core/correction.md and correct adapter; no separate principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+      "source_sha256": "228963799189f481827d6f28065f278bc2008ffa37030b1234cbd5814d36b9e9"
+    },
+    {
+      "name": "principle-exhaust-the-design-space",
+      "description": "Compare competing prototypes before committing to a novel design.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+      "source_sha256": "2de83d99f93f60ec6313455b0bc9aa9f0bfb93dd59f414f403691322db00d4db"
+    },
+    {
+      "name": "principle-experience-first",
+      "description": "Prioritize the user experience and polish in product tradeoffs.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-experience-first/SKILL.md",
+      "source_sha256": "58903529d733b1c1a7c9ccf127d45ef3c7d0d9f0b81164a4dc6b80efe6f2912b"
+    },
+    {
+      "name": "principle-explain-the-number",
+      "description": "Find the limiting factor and rule out misleading measurements.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-explain-the-number/SKILL.md",
+      "source_sha256": "cd5a25f9e7cf023627ccb470dc5faa97542f29b4319496a32b839a8e1e988047"
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "description": "Trace symptoms to their first cause and fix that cause.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-fix-root-causes/SKILL.md",
+      "source_sha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052"
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "description": "Choose core types, data structures and shared-state ownership before logic.",
+      "status": "covered (partial)",
+      "coverage": "Shared domain/design/refactoring guidance and retained owners; narrower than the full original skill.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-foundational-thinking/SKILL.md",
+      "source_sha256": "864b827e8199d946ce58beca0f89c4ed4099ed6e426fb698a3aaa45de2a9eea2"
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "description": "Keep bulk output and delegation from overwhelming the working context.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-guard-the-context-window/SKILL.md",
+      "source_sha256": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a"
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "description": "Prefer deletion and the smallest justified structure.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-laziness-protocol/SKILL.md",
+      "source_sha256": "1be6e7a435f26a75a76eb848b9c3d611b9977d0f5822361753244da25ca3ca45"
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "description": "Make commands converge safely through retries, crashes and partial runs.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+      "source_sha256": "7aa9327cf1f1aa057e95d47a0a78bd88a8f9d556b608866fee939d455a53a019"
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "description": "Move callers and remove the old internal API in the same change.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "source_sha256": "580ad9bb1a0994ecb924321ba49efc38a2f85c64e22c76fb133f57a78272a2e6"
+    },
+    {
+      "name": "principle-minimize-reader-load",
+      "description": "Reduce tracing layers, hidden state and unnecessary wrappers.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-minimize-reader-load/SKILL.md",
+      "source_sha256": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca"
+    },
+    {
+      "name": "principle-model-the-domain",
+      "description": "Use domain concepts to remove repeated shape assumptions and branching.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-model-the-domain/SKILL.md",
+      "source_sha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f"
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "description": "Proceed on authorized reversible work without unnecessary questions.",
+      "status": "covered (partial)",
+      "coverage": "Core authorization rules support reversible work; required approvals still govern.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+      "source_sha256": "05030a7a083c337676f793881b4e93cd218e8f1dd676529f56e6ac1d3efb8d1f"
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "description": "Converge on the target architecture through explicit phases.",
+      "status": "covered (partial)",
+      "coverage": "Shared domain/design/refactoring guidance and retained owners; narrower than the full original skill.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+      "source_sha256": "10eb91633aa570355ba4bb37088fcade2b22e498df7a58edc749e65bc5a78e2d"
+    },
+    {
+      "name": "principle-prove-it-works",
+      "description": "Verify the real artifact and user-visible result before declaring completion.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-prove-it-works/SKILL.md",
+      "source_sha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2"
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "description": "Reconsider the whole relevant design when adding a requirement.",
+      "status": "covered (partial)",
+      "coverage": "Shared domain/design/refactoring guidance and retained owners; narrower than the full original skill.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+      "source_sha256": "170e0a658783e43fee8ec5a8c2422a4abb8f69cef621dd1819a95910b8207034"
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "description": "Eliminate shared write targets before adding serialization.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "source_sha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb"
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "description": "Sequence work into units that each end in a checked state.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+      "source_sha256": "2ccbbacc56ace5afdfb8670cef19d7bd009fb2a0033b9a741cbdf2b6baf72187"
+    },
+    {
+      "name": "principle-subtract-before-you-add",
+      "description": "Remove dead code and redundant structure before adding more.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+      "source_sha256": "8c93bb9d1a7f38e2ef37655d93f0e790fa59903105af3d500cc8a663ebe45f3f"
+    },
+    {
+      "name": "principle-test-behavior-not-implementation",
+      "description": "Test observable behavior while allowing internal refactors.",
+      "status": "covered",
+      "coverage": "Shared core principles/playbooks; no separate registered principle entry.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+      "source_sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6"
+    },
+    {
+      "name": "principle-type-system-discipline",
+      "description": "Represent domain constraints and exhaustive states in types.",
+      "status": "covered (partial)",
+      "coverage": "Shared domain/design/refactoring guidance and retained owners; narrower than the full original skill.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/principle-type-system-discipline/SKILL.md",
+      "source_sha256": "5cdaf79785e3c12b2592b9469ee8c272143eb86ab7a18d8382197cea5fd30106"
+    },
+    {
+      "name": "recall",
+      "description": "Reconstruct recent working context from authorized history, live state and shared records.",
+      "status": "not installed",
+      "coverage": "Assessment/proposal only; no implementation authorized by this catalog.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/recall/SKILL.md",
+      "source_sha256": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89"
+    },
+    {
+      "name": "reflect",
+      "description": "Review a transcript for lessons and route them to skill changes.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/reflect/SKILL.md",
+      "source_sha256": "1f5a8c246cdee8251f8667d85bd5d97f6c2801f505843c26ddbd6c621632519b"
+    },
+    {
+      "name": "setup-pstack",
+      "description": "Configure pstack roles, models and reasoning budgets in the original host.",
+      "status": "adapted",
+      "coverage": "Codex entry: adapters/codex/skills/setup-pstack; fixed-effort and authorization constraints apply.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/setup-pstack/SKILL.md",
+      "source_sha256": "d61b47256a18155a81c8e5ef95e3cc6569ce8c18317c35c4dd9c8015cf68cb59"
+    },
+    {
+      "name": "sharpen",
+      "description": "Clarify the goal, expert approach and needed specification before starting.",
+      "status": "covered (partial)",
+      "coverage": "Retained engineering-gate owner handles goal, scope and verification preparation.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/sharpen/SKILL.md",
+      "source_sha256": "6bcd73916696eb9c5b79b6f960983760c34bcc28937c11142dd8d86b5107aa46"
+    },
+    {
+      "name": "show-me-your-work",
+      "description": "Keep a reviewable decision log for long-running or unattended work.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/show-me-your-work/SKILL.md",
+      "source_sha256": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1"
+    },
+    {
+      "name": "swarm",
+      "description": "Dispatch parallel workers over independent scopes and combine their reports.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/swarm/SKILL.md",
+      "source_sha256": "031657cb81e490f9aed5c75d6ff2a4fda35ccafbaf72be604e59481cc4080cdc"
+    },
+    {
+      "name": "tdd",
+      "description": "Use focused behavioral failing/passing tests when requested or cheap and appropriate.",
+      "status": "covered",
+      "coverage": "Retained Matt Pocock tdd owner; original pstack entry not installed.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/tdd/SKILL.md",
+      "source_sha256": "eeb868e2dfebee528d730a67d7b17498fac4bb85dec2e38bc5c5176aca4d5d2f"
+    },
+    {
+      "name": "teach",
+      "description": "Explain a body of work using runtime behavior and design rationale.",
+      "status": "covered (partial)",
+      "coverage": "Retained Matt Pocock teach source/skill; no original how/why orchestration.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/teach/SKILL.md",
+      "source_sha256": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4"
+    },
+    {
+      "name": "technical-writing",
+      "description": "Apply layered technical-documentation and clear-language standards.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/technical-writing/SKILL.md",
+      "source_sha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43"
+    },
+    {
+      "name": "typescript-best-practices",
+      "description": "Apply TypeScript-specific implementation guidance.",
+      "status": "not installed",
+      "coverage": "No equivalent entry is activated by this catalog; assess an actual unmet gap first.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/typescript-best-practices/SKILL.md",
+      "source_sha256": "28f9e61710e205f6f3c5476f333483cff0e988f6a5b639e2faad536344b40c5e"
+    },
+    {
+      "name": "unslop",
+      "description": "Remove formulaic AI writing patterns.",
+      "status": "covered (partial)",
+      "coverage": "Retained no-ai-slop writing owner; original pstack entry not installed or bundled.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/unslop/SKILL.md",
+      "source_sha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f"
+    },
+    {
+      "name": "why",
+      "description": "Explain design motivation and tradeoffs from available cited evidence.",
+      "status": "covered (partial)",
+      "coverage": "Investigation playbook with authorized evidence; no upstream evidence fan-out.",
+      "source": "https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/why/SKILL.md",
+      "source_sha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed"
+    }
+  ]
+}

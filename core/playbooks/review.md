@@ -7,3 +7,5 @@ Adapted from upstream `interrogate`; upstream has no `review` playbook. This is 
 3. Trace each suspected bug to an actual input/call chain. Reject hypothetical reachability, personal design preferences, unnecessary abstractions, and findings already ruled out by repository constraints. One concrete finding can matter more than reviewer agreement.
 4. If authorized independent reviewers are useful, follow the execution adapter constraints; otherwise run lenses sequentially. No required multi-model panel. Inspect evidence yourself and consolidate duplicates.
 5. Classify findings as act on, consider, noted, or dismissed with a reason. Lead with actionable findings and file locations; include intent, review scope, material disagreements, and verification gaps. Report no actionable findings when appropriate. Do not change code, publish comments, or open a PR unless separately requested.
+
+For comment-specific review, use the [Comment Sicko policy](../comment-review.md) in report-only mode. Its recommendations do not authorize applying edits during a review request.

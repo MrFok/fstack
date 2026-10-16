@@ -1,0 +1,2179 @@
+{
+  "schema_version": 1,
+  "included": [
+    {
+      "name": "ask-matt",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/ask-matt",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c",
+          "published_sha256": "bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+        },
+        {
+          "path": "PHASE-BOUNDARIES.md",
+          "source_sha256": "a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed",
+          "published_sha256": "a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "64c6a9b3d2a9510f41298b073d4a753619cab640e414667cfac63783f9c63685",
+          "published_sha256": "64c6a9b3d2a9510f41298b073d4a753619cab640e414667cfac63783f9c63685"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "code-review",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/code-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352",
+          "published_sha256": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50",
+          "published_sha256": "47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "codebase-design",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/codebase-design",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
+          "published_sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+        },
+        {
+          "path": "DEEPENING.md",
+          "source_sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+          "published_sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+        },
+        {
+          "path": "DESIGN-IT-TWICE.md",
+          "source_sha256": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd",
+          "published_sha256": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+          "published_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "diagnosing-bugs",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/diagnosing-bugs",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b",
+          "published_sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+        },
+        {
+          "path": "scripts/hitl-loop.template.sh",
+          "source_sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503",
+          "published_sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "b32b019ddc1acd348773a5eefb5c0bb6bc8b7d8495357e904c4b469decffb643",
+          "published_sha256": "b32b019ddc1acd348773a5eefb5c0bb6bc8b7d8495357e904c4b469decffb643"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "domain-modeling",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/domain-modeling",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "ADR-FORMAT.md",
+          "source_sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+          "published_sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+          "published_sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+        },
+        {
+          "path": "CONTEXT-FORMAT.md",
+          "source_sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+          "published_sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+          "published_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "grill-me",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/grill-me",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
+          "published_sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "e0a2070992b1ed7f4d4d8504e0fae0cf9c96c8bab4dd50c37989b0f4c7ff1010",
+          "published_sha256": "e0a2070992b1ed7f4d4d8504e0fae0cf9c96c8bab4dd50c37989b0f4c7ff1010"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "grill-with-docs",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/grill-with-docs",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9",
+          "published_sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "fc6401cbf34f1f3b6cb5e97253e25671d822733fc3f985117fe0d162639abf61",
+          "published_sha256": "fc6401cbf34f1f3b6cb5e97253e25671d822733fc3f985117fe0d162639abf61"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "grilling",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/grilling",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+          "published_sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+          "published_sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": ".",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "bin/chrome-cdp",
+          "source_sha256": "427aef1a708088a01a5341517a801da681686db6db7b8f28a9b3fe1e1b0c1dba",
+          "published_sha256": "427aef1a708088a01a5341517a801da681686db6db7b8f28a9b3fe1e1b0c1dba"
+        },
+        {
+          "path": "bin/dev-setup",
+          "source_sha256": "f5a561f246f570e18b9b6c53f3e120451d5c0b31288f8a0f798ac3c1885abc7f",
+          "published_sha256": "f5a561f246f570e18b9b6c53f3e120451d5c0b31288f8a0f798ac3c1885abc7f"
+        },
+        {
+          "path": "bin/dev-teardown",
+          "source_sha256": "8b159695cdc81ba50a2fb71932b9a314f057eedcf3a3c315a98e2178c25c853c",
+          "published_sha256": "8b159695cdc81ba50a2fb71932b9a314f057eedcf3a3c315a98e2178c25c853c"
+        },
+        {
+          "path": "bin/gstack-analytics",
+          "source_sha256": "8194b699d6187d6d8f54fee5461df64a0691c20c8363092f8abd33ac48f3cb6c",
+          "published_sha256": "8194b699d6187d6d8f54fee5461df64a0691c20c8363092f8abd33ac48f3cb6c"
+        },
+        {
+          "path": "bin/gstack-artifacts-init",
+          "source_sha256": "0f1ebb2ee60bcbd0beaafd17a66a6e81ae7ded99e00e1d102f40faf0413890d5",
+          "published_sha256": "0f1ebb2ee60bcbd0beaafd17a66a6e81ae7ded99e00e1d102f40faf0413890d5"
+        },
+        {
+          "path": "bin/gstack-artifacts-url",
+          "source_sha256": "8e56503be9de521882363b486f8839476bad25dff4e1a71ae2f06cd190718968",
+          "published_sha256": "8e56503be9de521882363b486f8839476bad25dff4e1a71ae2f06cd190718968"
+        },
+        {
+          "path": "bin/gstack-brain-cache",
+          "source_sha256": "62c9a7bbd1161009279729d2b21617be9a8bf128911f7e702e09688eb5e0597e",
+          "published_sha256": "62c9a7bbd1161009279729d2b21617be9a8bf128911f7e702e09688eb5e0597e"
+        },
+        {
+          "path": "bin/gstack-brain-consumer",
+          "source_sha256": "e868ba339bb39ea35c77d8f3f6dc1cd2c600d7887396500565683ce447cbadda",
+          "published_sha256": "e868ba339bb39ea35c77d8f3f6dc1cd2c600d7887396500565683ce447cbadda"
+        },
+        {
+          "path": "bin/gstack-brain-context-load.ts",
+          "source_sha256": "de4604f9f2f19639610b899220817afca8b83643668f5efd5aa013ec444b5120",
+          "published_sha256": "de4604f9f2f19639610b899220817afca8b83643668f5efd5aa013ec444b5120"
+        },
+        {
+          "path": "bin/gstack-brain-enqueue",
+          "source_sha256": "0f6bdb3f3a2e7857b04304054a714df79865d94b278845c73d0fdfd4093e7d29",
+          "published_sha256": "0f6bdb3f3a2e7857b04304054a714df79865d94b278845c73d0fdfd4093e7d29"
+        },
+        {
+          "path": "bin/gstack-brain-reader",
+          "source_sha256": "d2a345f408ebbd726110eb26ddb8e271de43547df20a2b7be2080ae14be41a82",
+          "published_sha256": "d2a345f408ebbd726110eb26ddb8e271de43547df20a2b7be2080ae14be41a82"
+        },
+        {
+          "path": "bin/gstack-brain-restore",
+          "source_sha256": "f05a82470406c08a5268e557c809c56eb18e770578ae925b5ffc7e9be0d4e82b",
+          "published_sha256": "f05a82470406c08a5268e557c809c56eb18e770578ae925b5ffc7e9be0d4e82b"
+        },
+        {
+          "path": "bin/gstack-brain-sync",
+          "source_sha256": "839dd7373dc44e83606bfdb37f19f7f0fe192d9b6887d3ee019f14d56d05b851",
+          "published_sha256": "839dd7373dc44e83606bfdb37f19f7f0fe192d9b6887d3ee019f14d56d05b851"
+        },
+        {
+          "path": "bin/gstack-brain-uninstall",
+          "source_sha256": "5eb2fb559d3f6d136c10c0b5939981886de695c65aa7c3c6cb6523aa08142b5d",
+          "published_sha256": "5eb2fb559d3f6d136c10c0b5939981886de695c65aa7c3c6cb6523aa08142b5d"
+        },
+        {
+          "path": "bin/gstack-builder-profile",
+          "source_sha256": "11e99f40f65190986b6c95a93db9058b16e9556227e23f99adf03a9f915b9ae7",
+          "published_sha256": "11e99f40f65190986b6c95a93db9058b16e9556227e23f99adf03a9f915b9ae7"
+        },
+        {
+          "path": "bin/gstack-codex-probe",
+          "source_sha256": "956c0703d87d5b4e2b05be6e036cada3c08e26617a2a480ec11ea8fde16f6392",
+          "published_sha256": "956c0703d87d5b4e2b05be6e036cada3c08e26617a2a480ec11ea8fde16f6392"
+        },
+        {
+          "path": "bin/gstack-codex-session-import",
+          "source_sha256": "5b8c73219b709eb2663fe73d2e9c8581b2742461665a8e58a4739eedc22260be",
+          "published_sha256": "5b8c73219b709eb2663fe73d2e9c8581b2742461665a8e58a4739eedc22260be"
+        },
+        {
+          "path": "bin/gstack-community-dashboard",
+          "source_sha256": "6dbc7c3535f76b9df98d658ae5b56933d6454757191cf5bdd562c2fcf21abcbe",
+          "published_sha256": "6dbc7c3535f76b9df98d658ae5b56933d6454757191cf5bdd562c2fcf21abcbe"
+        },
+        {
+          "path": "bin/gstack-config",
+          "source_sha256": "76a8e6931606bfc22263ee82f6a608af64d32a991208bdfb20a15ebfc3596b41",
+          "published_sha256": "76a8e6931606bfc22263ee82f6a608af64d32a991208bdfb20a15ebfc3596b41"
+        },
+        {
+          "path": "bin/gstack-decision-log",
+          "source_sha256": "8cf166100b1eeb34820312c583c3703ef0ba8392c9e85230bec04a45b0aa0371",
+          "published_sha256": "8cf166100b1eeb34820312c583c3703ef0ba8392c9e85230bec04a45b0aa0371"
+        },
+        {
+          "path": "bin/gstack-decision-search",
+          "source_sha256": "d20205a2982f2ad54eb88ea3230aeb84a48718df10ac774a03a9009c77cd1df1",
+          "published_sha256": "d20205a2982f2ad54eb88ea3230aeb84a48718df10ac774a03a9009c77cd1df1"
+        },
+        {
+          "path": "bin/gstack-detach",
+          "source_sha256": "aa0e5d09e535bcbc86282456021ee29d135f9257da79762cc6c12b8a89aa3eed",
+          "published_sha256": "aa0e5d09e535bcbc86282456021ee29d135f9257da79762cc6c12b8a89aa3eed"
+        },
+        {
+          "path": "bin/gstack-developer-profile",
+          "source_sha256": "2529dcd929c6248fd756846b3b61e66b622fb3b6ce22addd8791fd29f6f186ca",
+          "published_sha256": "2529dcd929c6248fd756846b3b61e66b622fb3b6ce22addd8791fd29f6f186ca"
+        },
+        {
+          "path": "bin/gstack-diff-scope",
+          "source_sha256": "181d010d0dee9863349eff816e606e812ca33f834ee3ed19a5b38740389480f6",
+          "published_sha256": "181d010d0dee9863349eff816e606e812ca33f834ee3ed19a5b38740389480f6"
+        },
+        {
+          "path": "bin/gstack-distill-apply",
+          "source_sha256": "de27ef9805c4e244f7d0b9932710752932d8bf4e7b5d1849a630c324983b811b",
+          "published_sha256": "de27ef9805c4e244f7d0b9932710752932d8bf4e7b5d1849a630c324983b811b"
+        },
+        {
+          "path": "bin/gstack-distill-free-text",
+          "source_sha256": "5d5188aa855037d9a66c86b33c42c5e75dc89a642f6dc13ed0b9413e66b0b451",
+          "published_sha256": "5d5188aa855037d9a66c86b33c42c5e75dc89a642f6dc13ed0b9413e66b0b451"
+        },
+        {
+          "path": "bin/gstack-extension",
+          "source_sha256": "2ad9b9b2b8e57d0090a4719a43b897c442429bd8e2da41fe6c651b39ff3f5560",
+          "published_sha256": "2ad9b9b2b8e57d0090a4719a43b897c442429bd8e2da41fe6c651b39ff3f5560"
+        },
+        {
+          "path": "bin/gstack-gbrain-detect",
+          "source_sha256": "a8a79f6853533ae1fa8c0322c4794eb090d84b4306a8daa766036f9bd8592236",
+          "published_sha256": "a8a79f6853533ae1fa8c0322c4794eb090d84b4306a8daa766036f9bd8592236"
+        },
+        {
+          "path": "bin/gstack-gbrain-install",
+          "source_sha256": "9e4345e193763235639f48a7d8b925145a2b265b4db1363cbf2d1a5dd319cdfd",
+          "published_sha256": "9e4345e193763235639f48a7d8b925145a2b265b4db1363cbf2d1a5dd319cdfd"
+        },
+        {
+          "path": "bin/gstack-gbrain-lib.sh",
+          "source_sha256": "93604fb0ee0a645274c0d62b56e17db04237a4896a641962938be1f18dcf524d",
+          "published_sha256": "93604fb0ee0a645274c0d62b56e17db04237a4896a641962938be1f18dcf524d"
+        },
+        {
+          "path": "bin/gstack-gbrain-mcp-verify",
+          "source_sha256": "8155e5ab7b1ba638a7ed88e93d8bba5218a65e585a8e3e128a8015a25cf96b77",
+          "published_sha256": "8155e5ab7b1ba638a7ed88e93d8bba5218a65e585a8e3e128a8015a25cf96b77"
+        },
+        {
+          "path": "bin/gstack-gbrain-repo-policy",
+          "source_sha256": "1b4dca4a83d875de9071b0734da0d4402f214fdf9900f2e72315a934bad95304",
+          "published_sha256": "1b4dca4a83d875de9071b0734da0d4402f214fdf9900f2e72315a934bad95304"
+        },
+        {
+          "path": "bin/gstack-gbrain-source-wireup",
+          "source_sha256": "2282a9dfca7953015f4a122453aa5eb79ec9fd0bcbb984f7de3c9b8ca41db6d7",
+          "published_sha256": "2282a9dfca7953015f4a122453aa5eb79ec9fd0bcbb984f7de3c9b8ca41db6d7"
+        },
+        {
+          "path": "bin/gstack-gbrain-supabase-provision",
+          "source_sha256": "470a943d1ba20189ee874c95d1ca78aba1d5b4276ea8a01bcfd1f6a888ce5dbf",
+          "published_sha256": "470a943d1ba20189ee874c95d1ca78aba1d5b4276ea8a01bcfd1f6a888ce5dbf"
+        },
+        {
+          "path": "bin/gstack-gbrain-supabase-verify",
+          "source_sha256": "8223d2180d89b5a0670f564d25a31327723256d295c4098b1a570ca03931df95",
+          "published_sha256": "8223d2180d89b5a0670f564d25a31327723256d295c4098b1a570ca03931df95"
+        },
+        {
+          "path": "bin/gstack-gbrain-sync.ts",
+          "source_sha256": "1082aecda0484db8773880ada7430d4d2b08c31293b96067bb0d4aa7a5a95098",
+          "published_sha256": "1082aecda0484db8773880ada7430d4d2b08c31293b96067bb0d4aa7a5a95098"
+        },
+        {
+          "path": "bin/gstack-global-discover.ts",
+          "source_sha256": "9e5494b4de4ab810591e0c19bdffc5b8ca4d9f881b1ae33b78524be91c91f421",
+          "published_sha256": "9e5494b4de4ab810591e0c19bdffc5b8ca4d9f881b1ae33b78524be91c91f421"
+        },
+        {
+          "path": "bin/gstack-ios-qa-daemon",
+          "source_sha256": "38fbadf88fcb0059b819b3bbe9d85a5a5d5d1acb7eca832312c5c4ab96d17c06",
+          "published_sha256": "38fbadf88fcb0059b819b3bbe9d85a5a5d5d1acb7eca832312c5c4ab96d17c06"
+        },
+        {
+          "path": "bin/gstack-ios-qa-mint",
+          "source_sha256": "c08bdb9182a0439758dd32b4409a27d58ca31e4cc00791895efe9f06cdfa1ad7",
+          "published_sha256": "c08bdb9182a0439758dd32b4409a27d58ca31e4cc00791895efe9f06cdfa1ad7"
+        },
+        {
+          "path": "bin/gstack-jsonl-merge",
+          "source_sha256": "4878abc1984fab60c9712c5dc662ffb2add004d6e8e1f1cad3a2878c08266ad1",
+          "published_sha256": "4878abc1984fab60c9712c5dc662ffb2add004d6e8e1f1cad3a2878c08266ad1"
+        },
+        {
+          "path": "bin/gstack-learnings-log",
+          "source_sha256": "2aa235769814ffdbbf613c3bdacc13401b059739501708bef3089bc37502e69d",
+          "published_sha256": "2aa235769814ffdbbf613c3bdacc13401b059739501708bef3089bc37502e69d"
+        },
+        {
+          "path": "bin/gstack-learnings-search",
+          "source_sha256": "38887750ea436901b2d77bd12d4472e05a861399b826f921f9fdbff5ad241c01",
+          "published_sha256": "38887750ea436901b2d77bd12d4472e05a861399b826f921f9fdbff5ad241c01"
+        },
+        {
+          "path": "bin/gstack-memory-ingest.ts",
+          "source_sha256": "054ea57e7a18614cde838f5ce4c88d96cc56e1b9bf31e905f6f54be4bff69ca5",
+          "published_sha256": "054ea57e7a18614cde838f5ce4c88d96cc56e1b9bf31e905f6f54be4bff69ca5"
+        },
+        {
+          "path": "bin/gstack-model-benchmark",
+          "source_sha256": "3175126ffb69d9643d7d64ff60f3c6b466209382bf2d88d9040921f4f27ece73",
+          "published_sha256": "3175126ffb69d9643d7d64ff60f3c6b466209382bf2d88d9040921f4f27ece73"
+        },
+        {
+          "path": "bin/gstack-next-version",
+          "source_sha256": "59d326cfda75edf0b282d881e1d2f1e7babef1299b6d69fb6c2e4ea07562edfb",
+          "published_sha256": "59d326cfda75edf0b282d881e1d2f1e7babef1299b6d69fb6c2e4ea07562edfb"
+        },
+        {
+          "path": "bin/gstack-open-url",
+          "source_sha256": "e53c5cddeafc635577560a226f461c6df0b674f9ca95ac6147131e90d4b439a0",
+          "published_sha256": "e53c5cddeafc635577560a226f461c6df0b674f9ca95ac6147131e90d4b439a0"
+        },
+        {
+          "path": "bin/gstack-patch-names",
+          "source_sha256": "f5f1e3dbca7c56ceee7480900a292f741f32eb7c38616e8df7da26ca75b71e7f",
+          "published_sha256": "f5f1e3dbca7c56ceee7480900a292f741f32eb7c38616e8df7da26ca75b71e7f"
+        },
+        {
+          "path": "bin/gstack-paths",
+          "source_sha256": "ad917597879c293aea8ea9816e99c40ccce68a437017d84c19f50ba568ccb5f2",
+          "published_sha256": "ad917597879c293aea8ea9816e99c40ccce68a437017d84c19f50ba568ccb5f2"
+        },
+        {
+          "path": "bin/gstack-platform-detect",
+          "source_sha256": "6c90be3816429c6e995255deb051da495508d5c716345e26a17baf2d7acab684",
+          "published_sha256": "6c90be3816429c6e995255deb051da495508d5c716345e26a17baf2d7acab684"
+        },
+        {
+          "path": "bin/gstack-pr-title-rewrite.sh",
+          "source_sha256": "0e78f7b4be3adc5b58d9d3488c27e7e5158ff78ec873d7bb9822009a5199c8f7",
+          "published_sha256": "0e78f7b4be3adc5b58d9d3488c27e7e5158ff78ec873d7bb9822009a5199c8f7"
+        },
+        {
+          "path": "bin/gstack-question-log",
+          "source_sha256": "3ca64f449116c3675c643b6cade49bb4aa9fd76115fca5f967fd747ccd802df9",
+          "published_sha256": "3ca64f449116c3675c643b6cade49bb4aa9fd76115fca5f967fd747ccd802df9"
+        },
+        {
+          "path": "bin/gstack-question-preference",
+          "source_sha256": "fd3ea37045fb0e049bdf98871e3795a29707f9b7eb8edc3bf09802d8ae87a621",
+          "published_sha256": "fd3ea37045fb0e049bdf98871e3795a29707f9b7eb8edc3bf09802d8ae87a621"
+        },
+        {
+          "path": "bin/gstack-redact",
+          "source_sha256": "d7a55b6f972b9538842e6049f5dfdbc40c98e32f1d5951401258ae6b6414be64",
+          "published_sha256": "d7a55b6f972b9538842e6049f5dfdbc40c98e32f1d5951401258ae6b6414be64"
+        },
+        {
+          "path": "bin/gstack-redact-prepush",
+          "source_sha256": "cf9eb7e80bbf2e6cbfb4d1e8f0e2ccba699ac9549f701c4fa163ea9a6a8de4d9",
+          "published_sha256": "cf9eb7e80bbf2e6cbfb4d1e8f0e2ccba699ac9549f701c4fa163ea9a6a8de4d9"
+        },
+        {
+          "path": "bin/gstack-relink",
+          "source_sha256": "a9fd035f26a160f8362b76f24533341c59bf8256d97eaf39e9d4a804c6a44b07",
+          "published_sha256": "a9fd035f26a160f8362b76f24533341c59bf8256d97eaf39e9d4a804c6a44b07"
+        },
+        {
+          "path": "bin/gstack-repo-mode",
+          "source_sha256": "dcc8ea6ef186d260cb82b7a1ef11e4fe43201560e3959629956287e3d9be89fd",
+          "published_sha256": "dcc8ea6ef186d260cb82b7a1ef11e4fe43201560e3959629956287e3d9be89fd"
+        },
+        {
+          "path": "bin/gstack-review-log",
+          "source_sha256": "50ef8752eaf1b9cea7781b1022e40aa26e07c9e30e8bf1e7dea67024689dd60e",
+          "published_sha256": "50ef8752eaf1b9cea7781b1022e40aa26e07c9e30e8bf1e7dea67024689dd60e"
+        },
+        {
+          "path": "bin/gstack-review-read",
+          "source_sha256": "99110eb6f0e0d3eea2aa20eddc149c387ddc65e0af5d741d05fb21b0f810375c",
+          "published_sha256": "99110eb6f0e0d3eea2aa20eddc149c387ddc65e0af5d741d05fb21b0f810375c"
+        },
+        {
+          "path": "bin/gstack-security-dashboard",
+          "source_sha256": "702d298ad5a9128f43931ac7d11cd78be1c5ae9437e347a2a37b35bcd19117c0",
+          "published_sha256": "702d298ad5a9128f43931ac7d11cd78be1c5ae9437e347a2a37b35bcd19117c0"
+        },
+        {
+          "path": "bin/gstack-session-kind",
+          "source_sha256": "6240b717cd20c349300f34da2039900eefb2ba1e884c2431c293f9239f500a57",
+          "published_sha256": "6240b717cd20c349300f34da2039900eefb2ba1e884c2431c293f9239f500a57"
+        },
+        {
+          "path": "bin/gstack-session-update",
+          "source_sha256": "5668ce460d1e64759b0e7a8b14fae4bf9242961b0e763360f1999713909aa10e",
+          "published_sha256": "5668ce460d1e64759b0e7a8b14fae4bf9242961b0e763360f1999713909aa10e"
+        },
+        {
+          "path": "bin/gstack-settings-hook",
+          "source_sha256": "504bed3e049877446a02462b8759796af08e760db38af7dd992e0fa0b6ada10d",
+          "published_sha256": "504bed3e049877446a02462b8759796af08e760db38af7dd992e0fa0b6ada10d"
+        },
+        {
+          "path": "bin/gstack-slug",
+          "source_sha256": "442fce24ba8775c85027e596bcbe7561f4c72c40602f73435101742bb125b238",
+          "published_sha256": "442fce24ba8775c85027e596bcbe7561f4c72c40602f73435101742bb125b238"
+        },
+        {
+          "path": "bin/gstack-specialist-stats",
+          "source_sha256": "f64d2d43c9e220252cca096bf6efe148cd822823e11bdb7ebe964578d209be79",
+          "published_sha256": "f64d2d43c9e220252cca096bf6efe148cd822823e11bdb7ebe964578d209be79"
+        },
+        {
+          "path": "bin/gstack-taste-update",
+          "source_sha256": "0160f80754cb193a7dd134547e37e8cc01d2c3288a5d000cf474c1c270ec93cd",
+          "published_sha256": "0160f80754cb193a7dd134547e37e8cc01d2c3288a5d000cf474c1c270ec93cd"
+        },
+        {
+          "path": "bin/gstack-team-init",
+          "source_sha256": "c02d8d62da793d1794c42908fbcfce16c83108b38cd3a167280fc5552f368044",
+          "published_sha256": "c02d8d62da793d1794c42908fbcfce16c83108b38cd3a167280fc5552f368044"
+        },
+        {
+          "path": "bin/gstack-telemetry-log",
+          "source_sha256": "4754f44d0924102c3c81909a1c73c0328b653949d66f427d441758375dd53f19",
+          "published_sha256": "4754f44d0924102c3c81909a1c73c0328b653949d66f427d441758375dd53f19"
+        },
+        {
+          "path": "bin/gstack-telemetry-sync",
+          "source_sha256": "bcb95de64b198cff6095bc3a3dd7df4628e082b865fc9b05cdf5f18c28cd905f",
+          "published_sha256": "bcb95de64b198cff6095bc3a3dd7df4628e082b865fc9b05cdf5f18c28cd905f"
+        },
+        {
+          "path": "bin/gstack-timeline-log",
+          "source_sha256": "f816ee09ae4de4d47722188d5a0babacdf211502e2802c177cf4e6ad953a4463",
+          "published_sha256": "f816ee09ae4de4d47722188d5a0babacdf211502e2802c177cf4e6ad953a4463"
+        },
+        {
+          "path": "bin/gstack-timeline-read",
+          "source_sha256": "0255bc7a491ea7b368a19d78a3cbb5b9150c04d87f56fa759ce1a0d5b7de545a",
+          "published_sha256": "0255bc7a491ea7b368a19d78a3cbb5b9150c04d87f56fa759ce1a0d5b7de545a"
+        },
+        {
+          "path": "bin/gstack-uninstall",
+          "source_sha256": "31b9b13df8d462792d24c7f4ee1b35c68ebbfc3d89cce25840d8aac83233a6a2",
+          "published_sha256": "31b9b13df8d462792d24c7f4ee1b35c68ebbfc3d89cce25840d8aac83233a6a2"
+        },
+        {
+          "path": "bin/gstack-update-check",
+          "source_sha256": "ae0b155e0d1ecbd7077e184c552b43f164616e4039cab9701db9c4a3b63ada3e",
+          "published_sha256": "ae0b155e0d1ecbd7077e184c552b43f164616e4039cab9701db9c4a3b63ada3e"
+        },
+        {
+          "path": "bin/gstack-version-bump",
+          "source_sha256": "0ba5d1550b5268ad00413fb6415b774575d2c8a892b937432a553bdcd308f809",
+          "published_sha256": "0ba5d1550b5268ad00413fb6415b774575d2c8a892b937432a553bdcd308f809"
+        },
+        {
+          "path": "browse/bin/find-browse",
+          "source_sha256": "9ab6afc80175d9bf89d9879ab4fb4bfa879be5dffd1450ebad4a31f6ab188beb",
+          "published_sha256": "b8384a68c84ff7cce502bf1c1fcf8f9e0aa88565010f67747dfc277215e757d2"
+        },
+        {
+          "path": "browse/bin/remote-slug",
+          "source_sha256": "f8fd59204ecb65c05be69b1f7f8b2282b2b03c05cdd075cc61dc455cd2f2d388",
+          "published_sha256": "dad6f5ba6973242b47b35e4b62d8108f9d3f9bb4886a198646efcb7b447868f8"
+        },
+        {
+          "path": "ETHOS.md",
+          "source_sha256": "dedb0b945ce542b6a5da8af99b974a88a71465870978f3831c4a01d18db8e57b",
+          "published_sha256": "dedb0b945ce542b6a5da8af99b974a88a71465870978f3831c4a01d18db8e57b"
+        },
+        {
+          "path": "review/checklist.md",
+          "source_sha256": "1fb9c5eafa0db7c95156559deea07c77f388fb47db27aeee8ab3ca1ee1f7ad7c",
+          "published_sha256": "1fb9c5eafa0db7c95156559deea07c77f388fb47db27aeee8ab3ca1ee1f7ad7c"
+        },
+        {
+          "path": "review/design-checklist.md",
+          "source_sha256": "e6f4ac34f034005c7fc91e4008bb8101a0973a26230b86b50c4f580182e6c8bb",
+          "published_sha256": "e6f4ac34f034005c7fc91e4008bb8101a0973a26230b86b50c4f580182e6c8bb"
+        },
+        {
+          "path": "review/greptile-triage.md",
+          "source_sha256": "60fbc224b9b54c0d1fea884d5caf5b1b03957c07fccddb9ba7cedff988920bbd",
+          "published_sha256": "60fbc224b9b54c0d1fea884d5caf5b1b03957c07fccddb9ba7cedff988920bbd"
+        },
+        {
+          "path": "review/TODOS-format.md",
+          "source_sha256": "faf7774c45356ee7990cba0289ca71bf77491394608052e4f711f5436046613c",
+          "published_sha256": "faf7774c45356ee7990cba0289ca71bf77491394608052e4f711f5436046613c"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "66dea01a92c2b175eafb7d555405f44c721f4a99f18e2722ba1b094ced282ad3",
+          "published_sha256": "66dea01a92c2b175eafb7d555405f44c721f4a99f18e2722ba1b094ced282ad3"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "bin/gstack-global-discover.exe",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "browse/dist/.version",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "browse/dist/browse.exe",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "browse/dist/bun-polyfill.cjs",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "browse/dist/find-browse.exe",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "browse/dist/server-node.mjs",
+          "reason": "compiled runtime artifact; external runtime dependency, not portable source"
+        },
+        {
+          "path": "gstack-upgrade/SKILL.md",
+          "reason": "older duplicate; canonical gstack-upgrade source is bundled separately"
+        }
+      ]
+    },
+    {
+      "name": "gstack-benchmark",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "benchmark",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "4ee17a789dc225348db1c16650fce05218e8b2f3080dadc5ab742bb047c205a4",
+          "published_sha256": "4ee17a789dc225348db1c16650fce05218e8b2f3080dadc5ab742bb047c205a4"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "959b53972a078713fa986b4a08975727ea2a296367ce8aed3ee9b825919f41da",
+          "published_sha256": "959b53972a078713fa986b4a08975727ea2a296367ce8aed3ee9b825919f41da"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-benchmark-models",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "benchmark-models",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "e18fa6565e66ade60931c5d80d22192912c6a7a084a0c9462d9bed61c9a445b8",
+          "published_sha256": "e18fa6565e66ade60931c5d80d22192912c6a7a084a0c9462d9bed61c9a445b8"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "4d7c5781904fd3415a8c84f14376b63066661b7bea2f39c3ff9aa27142c102c8",
+          "published_sha256": "4d7c5781904fd3415a8c84f14376b63066661b7bea2f39c3ff9aa27142c102c8"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-browse",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "browse",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "91dd65ef6399cdf9b58a8ccf2d27d425f41e6ab2257285d50078e88e74a883f3",
+          "published_sha256": "91dd65ef6399cdf9b58a8ccf2d27d425f41e6ab2257285d50078e88e74a883f3"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "a5cc80bdf413f5be9e932d5d7c7f346c48f56aa1e43dbaa2f2f9e4eceb0cad7a",
+          "published_sha256": "a5cc80bdf413f5be9e932d5d7c7f346c48f56aa1e43dbaa2f2f9e4eceb0cad7a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-canary",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "canary",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "f43584c16d2f632783b6c4d12b5ec901e11ab09e657b6fbaf0f7d37af8201a50",
+          "published_sha256": "f43584c16d2f632783b6c4d12b5ec901e11ab09e657b6fbaf0f7d37af8201a50"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "e6c3748396ef99f8f519b8799a4dbfe20f999ed7a797d05bf5108d6997ccb84d",
+          "published_sha256": "e6c3748396ef99f8f519b8799a4dbfe20f999ed7a797d05bf5108d6997ccb84d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-careful",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "careful",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "72ca88d1287b365ce632c80b91a8c63b2edb6ccbb3bc526304765b2d002ecccb",
+          "published_sha256": "72ca88d1287b365ce632c80b91a8c63b2edb6ccbb3bc526304765b2d002ecccb"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "1a2fa75e7abe0ffd201dbc6071bbc21a025e18686ab905b227b30030a5117869",
+          "published_sha256": "1a2fa75e7abe0ffd201dbc6071bbc21a025e18686ab905b227b30030a5117869"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-claude",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "claude",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "877e34f5c39548939a23de1c1b7581319b5765ed031154ccbbcec110651ba733",
+          "published_sha256": "877e34f5c39548939a23de1c1b7581319b5765ed031154ccbbcec110651ba733"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "39659cdd6d522be1c0c39039b81b86dbe37c5ea9c35cc764c84993a638e63bc7",
+          "published_sha256": "39659cdd6d522be1c0c39039b81b86dbe37c5ea9c35cc764c84993a638e63bc7"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-context-restore",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "context-restore",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "acc0761366bbc9f5a306a44c34ceead0cdf0ab3c481108fa964a693b590e5908",
+          "published_sha256": "acc0761366bbc9f5a306a44c34ceead0cdf0ab3c481108fa964a693b590e5908"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "68389ec2549b04c91b0d7cf677bec36e25ec6055d382d1e14752443af0ac0696",
+          "published_sha256": "68389ec2549b04c91b0d7cf677bec36e25ec6055d382d1e14752443af0ac0696"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-context-save",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "context-save",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "34196b2a1756fe3fd44c96b3888f466a7c32820c3200d12de80805ae0c1de01c",
+          "published_sha256": "34196b2a1756fe3fd44c96b3888f466a7c32820c3200d12de80805ae0c1de01c"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "7b948a9701e0d082cb31a3530627aeb41fde379e2618cc8b390e0b56af24bdcf",
+          "published_sha256": "7b948a9701e0d082cb31a3530627aeb41fde379e2618cc8b390e0b56af24bdcf"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-cso",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "cso",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "1b28a51ac800f9bd3aab232f44fec78a62725695475b78c77c4ad473148ffd81",
+          "published_sha256": "1b28a51ac800f9bd3aab232f44fec78a62725695475b78c77c4ad473148ffd81"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "9cc0c4f502f0347607b9384adc0d16a68620b92426ac80897fd54aab3a2edb41",
+          "published_sha256": "9cc0c4f502f0347607b9384adc0d16a68620b92426ac80897fd54aab3a2edb41"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-design-consultation",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "design-consultation",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "bacc8ece22291ac5007a8db5a5e60f41c38adc1b4c103da8dfdcbbd753063cb1",
+          "published_sha256": "bacc8ece22291ac5007a8db5a5e60f41c38adc1b4c103da8dfdcbbd753063cb1"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "c402b256e19f4a022d6bbcf7345dde163f1e1d16edbf9a8d0f4f746650df401c",
+          "published_sha256": "c402b256e19f4a022d6bbcf7345dde163f1e1d16edbf9a8d0f4f746650df401c"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-design-html",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "design-html",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "7c7d09c698001b036647129d42539c18919c0864f696f14039e6f29790adc167",
+          "published_sha256": "7c7d09c698001b036647129d42539c18919c0864f696f14039e6f29790adc167"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "b6d9f552b691296ad7f367fbfadfbb1bfa4607fd63f40f86496600c158071ffd",
+          "published_sha256": "b6d9f552b691296ad7f367fbfadfbb1bfa4607fd63f40f86496600c158071ffd"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-design-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "design-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "b32dc8d97a32a43aadb3fe5b422b9dfbe43d1d1f3dafdb4d0098069514fb19e0",
+          "published_sha256": "b32dc8d97a32a43aadb3fe5b422b9dfbe43d1d1f3dafdb4d0098069514fb19e0"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d4c7a1130617143d86f969bd3cc80552e56597f529d6eb8c2911921eb4e2ba7a",
+          "published_sha256": "d4c7a1130617143d86f969bd3cc80552e56597f529d6eb8c2911921eb4e2ba7a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-design-shotgun",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "design-shotgun",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "3672c16f2ed37e1017d68e2cc540034b56304121b63fe992e9ea26effb44638a",
+          "published_sha256": "3672c16f2ed37e1017d68e2cc540034b56304121b63fe992e9ea26effb44638a"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "11cc0bf4918eae6015645d64893f06225b8b7f1856465dcd250928b96df064f4",
+          "published_sha256": "11cc0bf4918eae6015645d64893f06225b8b7f1856465dcd250928b96df064f4"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-devex-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "devex-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "96028306e6180641797dcb5f59fa235f363a59e42846a9257087e55a8846e068",
+          "published_sha256": "96028306e6180641797dcb5f59fa235f363a59e42846a9257087e55a8846e068"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "c6ccd6265e012b205ca25840441aaee224e944322ed8c47edad7503449f75e17",
+          "published_sha256": "c6ccd6265e012b205ca25840441aaee224e944322ed8c47edad7503449f75e17"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-diagram",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "diagram",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "c0a2766feae39bf306ac8186cb77171e9d7bb661c3ff0bf108a0b3b1f0a700c4",
+          "published_sha256": "c0a2766feae39bf306ac8186cb77171e9d7bb661c3ff0bf108a0b3b1f0a700c4"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "254d465d8e0dede0f5f238a881a972f413f2d5407df882224ebfb0a467276fb0",
+          "published_sha256": "254d465d8e0dede0f5f238a881a972f413f2d5407df882224ebfb0a467276fb0"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-document-generate",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "document-generate",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "6fd1ffd646b6aea9aaa51a6f1d3854137d9960dcf93d45d854522e89b8e5e862",
+          "published_sha256": "6fd1ffd646b6aea9aaa51a6f1d3854137d9960dcf93d45d854522e89b8e5e862"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "f21940d93b6e88960fbb9676eea26c6f855ab1096fecaa206ae5bfc9d220323d",
+          "published_sha256": "f21940d93b6e88960fbb9676eea26c6f855ab1096fecaa206ae5bfc9d220323d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-document-release",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "document-release",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "3003640853229b058041258bd32788b845ec12e95cef63957b9ce8df2414b387",
+          "published_sha256": "3003640853229b058041258bd32788b845ec12e95cef63957b9ce8df2414b387"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "59d61844f485ec8df4c58cbe8912037aaa39cf4422be512ef2191522997d0ba7",
+          "published_sha256": "59d61844f485ec8df4c58cbe8912037aaa39cf4422be512ef2191522997d0ba7"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-freeze",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "freeze",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "9d390c3b1165410898ee9ddd29f38932836aa8b4c60eba29db878a9f24595d3e",
+          "published_sha256": "9d390c3b1165410898ee9ddd29f38932836aa8b4c60eba29db878a9f24595d3e"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d14b646fca73fa406948c9d30ab46003426212a8edf53c078dbcbb023e36c167",
+          "published_sha256": "d14b646fca73fa406948c9d30ab46003426212a8edf53c078dbcbb023e36c167"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-guard",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "guard",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "d7e7faee02c598fcf64e6d77a35ab551a48db7e13a595eab1d26f0391db846b2",
+          "published_sha256": "d7e7faee02c598fcf64e6d77a35ab551a48db7e13a595eab1d26f0391db846b2"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "8241611e5314aa71e8937bd3f1535cc7ed51e71171d93e9f6be4cd46522f11a0",
+          "published_sha256": "8241611e5314aa71e8937bd3f1535cc7ed51e71171d93e9f6be4cd46522f11a0"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-health",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "health",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "7090d47847ea9e97d6f222b63e5cb053a2fd73fc60195483f157d3be8d8bcc8b",
+          "published_sha256": "7090d47847ea9e97d6f222b63e5cb053a2fd73fc60195483f157d3be8d8bcc8b"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "217378c9438409235b551ba23e582ad0d65a7bb71924801658a4db8397c4eb51",
+          "published_sha256": "217378c9438409235b551ba23e582ad0d65a7bb71924801658a4db8397c4eb51"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-ios-clean",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "ios-clean",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "ee2661720235950770113f7fd9dc5ed64dafb018f4d1362afda01172c1de0aaa",
+          "published_sha256": "ee2661720235950770113f7fd9dc5ed64dafb018f4d1362afda01172c1de0aaa"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "63b35659de06d0908c863cf8b4a9a7f560310cda504e19e7339f87ebc5244489",
+          "published_sha256": "63b35659de06d0908c863cf8b4a9a7f560310cda504e19e7339f87ebc5244489"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-ios-design-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "ios-design-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "56356dfd6e98fb8c171d7e1970241129d11a04fe1f28bb966d67a4903e72d263",
+          "published_sha256": "56356dfd6e98fb8c171d7e1970241129d11a04fe1f28bb966d67a4903e72d263"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "5f3aa5e7008061753cf50cba8da58d8ffb869fb7e706aecb73728a8a983937d9",
+          "published_sha256": "5f3aa5e7008061753cf50cba8da58d8ffb869fb7e706aecb73728a8a983937d9"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-ios-fix",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "ios-fix",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "3a4faab4563b5f4398d4cf221ce71a015ec7d4c445676a8266ccada41c878dbb",
+          "published_sha256": "3a4faab4563b5f4398d4cf221ce71a015ec7d4c445676a8266ccada41c878dbb"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "e3ad28807574885ba54214bbef696e4e7cac261803ebf6429df4fbf78267268f",
+          "published_sha256": "e3ad28807574885ba54214bbef696e4e7cac261803ebf6429df4fbf78267268f"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-ios-qa",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "ios-qa",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "86655b6de1b6624a34bdeb6cdb92899145d630a9d51e7f943c2ddb4711df69a4",
+          "published_sha256": "86655b6de1b6624a34bdeb6cdb92899145d630a9d51e7f943c2ddb4711df69a4"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "1ac5f54ad4b0a110101c43007182d42c238808b8bc34b26d26e7e4618dc8e71d",
+          "published_sha256": "1ac5f54ad4b0a110101c43007182d42c238808b8bc34b26d26e7e4618dc8e71d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-ios-sync",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "ios-sync",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "f488716f95c91abdf7e45f05a7ad441c4cda980e8330b8b082a4cf9fc2e893fa",
+          "published_sha256": "f488716f95c91abdf7e45f05a7ad441c4cda980e8330b8b082a4cf9fc2e893fa"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "7e1801ba14d0b1a468f08dd27eb6bb0b804c245d54d4464b5c7f4467c02b8c1d",
+          "published_sha256": "7e1801ba14d0b1a468f08dd27eb6bb0b804c245d54d4464b5c7f4467c02b8c1d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-learn",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "learn",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "77e1e4538a2bf722118d662ac65b700f23f64dce5a6921c736cb8cab99eab009",
+          "published_sha256": "77e1e4538a2bf722118d662ac65b700f23f64dce5a6921c736cb8cab99eab009"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "49a13d7ca35ea14846d1147813f27b5d772b248a3cbffc50ab85724663050359",
+          "published_sha256": "49a13d7ca35ea14846d1147813f27b5d772b248a3cbffc50ab85724663050359"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-make-pdf",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "make-pdf",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "640f91cbb85812dd3139ca4bc352edcea5f2b7ec127f162954c98827cda362f7",
+          "published_sha256": "640f91cbb85812dd3139ca4bc352edcea5f2b7ec127f162954c98827cda362f7"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "ae885006554b1c509351c3f0bf3eb27efbab14b42dd35fae7cc8e3a0f8182e1e",
+          "published_sha256": "ae885006554b1c509351c3f0bf3eb27efbab14b42dd35fae7cc8e3a0f8182e1e"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-office-hours",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "office-hours",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "52c4851c8b6c499b60fb8aa7dae04ec0dca3e59494a06340c49cc7786b4f04f3",
+          "published_sha256": "52c4851c8b6c499b60fb8aa7dae04ec0dca3e59494a06340c49cc7786b4f04f3"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "eff026cf0649b937a16dfb0fb36afdc82cc6412bb1eb3ce97366b153d291db77",
+          "published_sha256": "eff026cf0649b937a16dfb0fb36afdc82cc6412bb1eb3ce97366b153d291db77"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-open-gstack-browser",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "open-gstack-browser",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "aa6a3c42647e238776b9943b324b4361afb92fad979cf779a19aaf26fefadd2f",
+          "published_sha256": "aa6a3c42647e238776b9943b324b4361afb92fad979cf779a19aaf26fefadd2f"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d3b576842414c10b6a8b8be79305b415ff5e6dbde48e864e108b6fdd380e91fe",
+          "published_sha256": "d3b576842414c10b6a8b8be79305b415ff5e6dbde48e864e108b6fdd380e91fe"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-pair-agent",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "pair-agent",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "eccc61583c76a99f3dddc729888984adf28f7203e88d9e991df9189da55fd782",
+          "published_sha256": "eccc61583c76a99f3dddc729888984adf28f7203e88d9e991df9189da55fd782"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "9a8e8fcedd8faa37367aaecc3f65bfee93cc7f22aef85335780c6a38da12e85c",
+          "published_sha256": "9a8e8fcedd8faa37367aaecc3f65bfee93cc7f22aef85335780c6a38da12e85c"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-plan-ceo-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "plan-ceo-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "458236f9002ae66510f2b1d66a026b4825a18cc3e72d6adf10ad11e169ab4889",
+          "published_sha256": "458236f9002ae66510f2b1d66a026b4825a18cc3e72d6adf10ad11e169ab4889"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "b974eb136ce42f63399d7d89a22bc6726828c42cee99b36546b4da671708ae2e",
+          "published_sha256": "b974eb136ce42f63399d7d89a22bc6726828c42cee99b36546b4da671708ae2e"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-plan-design-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "plan-design-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "f1c7db7192398be6e892acbc65e9972d315f89536b8b4a6468868fd3dda1d09e",
+          "published_sha256": "f1c7db7192398be6e892acbc65e9972d315f89536b8b4a6468868fd3dda1d09e"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "46677a8ae3e60a2e0ead546a3b032cc09dd65bd1877b73c6a3a6b48d2246d0ab",
+          "published_sha256": "46677a8ae3e60a2e0ead546a3b032cc09dd65bd1877b73c6a3a6b48d2246d0ab"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-plan-devex-review",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "plan-devex-review",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "9b9490445db13a315eaf66c3f8288fdb1c206d791423cf1020b5e90ef861d388",
+          "published_sha256": "9b9490445db13a315eaf66c3f8288fdb1c206d791423cf1020b5e90ef861d388"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "7e47f287ccc77785bf261c20ea6ae06693e076d3ad316b6d20f643cb78a2a92f",
+          "published_sha256": "7e47f287ccc77785bf261c20ea6ae06693e076d3ad316b6d20f643cb78a2a92f"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-plan-tune",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "plan-tune",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "836216abd988a298a33a789e7754d997d30a1a47d83afbd242b14781a63b4a4f",
+          "published_sha256": "836216abd988a298a33a789e7754d997d30a1a47d83afbd242b14781a63b4a4f"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "753dfd45db23b18bd30889a38a6bd4e57488c3ed9a0aa0f545f32a6437a673bd",
+          "published_sha256": "753dfd45db23b18bd30889a38a6bd4e57488c3ed9a0aa0f545f32a6437a673bd"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-qa",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "qa",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "fbaafd5f0a6cde8c8a3c474223f3cdb4ba709844b0dfd2f1ddb9bd2991de06d2",
+          "published_sha256": "fbaafd5f0a6cde8c8a3c474223f3cdb4ba709844b0dfd2f1ddb9bd2991de06d2"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "2952edaaaabbe95781ca31801c9fe0da4f99079d4349b62aca18d392a5ec60f5",
+          "published_sha256": "2952edaaaabbe95781ca31801c9fe0da4f99079d4349b62aca18d392a5ec60f5"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-qa-only",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "qa-only",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "5713727f67f8e54051c3558a52ff88231d74e87733655529aadbf20c44d618e2",
+          "published_sha256": "5713727f67f8e54051c3558a52ff88231d74e87733655529aadbf20c44d618e2"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "5f9b8193abf54a383c1d3900dc1b161723d24f9817a526ad275f799442f352fb",
+          "published_sha256": "5f9b8193abf54a383c1d3900dc1b161723d24f9817a526ad275f799442f352fb"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-retro",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "retro",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "bf8dd7c1adaf64c901b82d95119312781ee58b0f906e50be9d88447dc7d3c3ac",
+          "published_sha256": "bf8dd7c1adaf64c901b82d95119312781ee58b0f906e50be9d88447dc7d3c3ac"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "bc9f717a7f4e95265b9088a638b25649e7e45a5e351396d7016aef644ce28c28",
+          "published_sha256": "bc9f717a7f4e95265b9088a638b25649e7e45a5e351396d7016aef644ce28c28"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-scrape",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "scrape",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "f6910898f4d8844039278c136c54bef48fc092a8064d4774a9949bebad48cc1d",
+          "published_sha256": "f6910898f4d8844039278c136c54bef48fc092a8064d4774a9949bebad48cc1d"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "a508866ed09115917fc10cdf9c6c1fbc4e0c8a1016bb38ff10e5c8e53c051fe4",
+          "published_sha256": "a508866ed09115917fc10cdf9c6c1fbc4e0c8a1016bb38ff10e5c8e53c051fe4"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-setup-browser-cookies",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "setup-browser-cookies",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "1c49dced2ebad55f2d3e9985d431148eb79a59abed8a9d76c45d78a2c49a32d0",
+          "published_sha256": "1c49dced2ebad55f2d3e9985d431148eb79a59abed8a9d76c45d78a2c49a32d0"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "a5403bd7f2e2a32f46854c40dc9ed276e5bc189cf7f96aaa3f2a3be718548497",
+          "published_sha256": "a5403bd7f2e2a32f46854c40dc9ed276e5bc189cf7f96aaa3f2a3be718548497"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-setup-gbrain",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "setup-gbrain",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "3f3c1935475336e04cc8f8c7a5fd32f9b279ec10a63c6910ae34a9819e717137",
+          "published_sha256": "3f3c1935475336e04cc8f8c7a5fd32f9b279ec10a63c6910ae34a9819e717137"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "5129f9e831d6ea46894c665bd527590f66f1b20f5ac98e163ddd09a44b91162b",
+          "published_sha256": "5129f9e831d6ea46894c665bd527590f66f1b20f5ac98e163ddd09a44b91162b"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-skillify",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "skillify",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "6324dcd53103b7821840cd5aa782d4e2072e74b42b3cbd82bd78868d51fa8c55",
+          "published_sha256": "6324dcd53103b7821840cd5aa782d4e2072e74b42b3cbd82bd78868d51fa8c55"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "fa7abb21f20910f3eb947e9c46fd88cbbee201743e96a01ac63daf6abe8d850a",
+          "published_sha256": "fa7abb21f20910f3eb947e9c46fd88cbbee201743e96a01ac63daf6abe8d850a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-sync-gbrain",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "sync-gbrain",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "0a9f16fb0643fffa2f754882c35c72255a996176bd1ba44af643b42a36fd599a",
+          "published_sha256": "0a9f16fb0643fffa2f754882c35c72255a996176bd1ba44af643b42a36fd599a"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "9530b9885317653f7fa45d7f79e53d3e2f966d0f124e3711afba94e77b03e563",
+          "published_sha256": "9530b9885317653f7fa45d7f79e53d3e2f966d0f124e3711afba94e77b03e563"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-unfreeze",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "unfreeze",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "89ff3e1f34c920c0c360f5f7ef2e8d3af684b329145eb8eb3d64e487b94da61f",
+          "published_sha256": "89ff3e1f34c920c0c360f5f7ef2e8d3af684b329145eb8eb3d64e487b94da61f"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "a330adee935ffc70f7a34794e353d7ef6243e721c0650793fe442f73aaa2d815",
+          "published_sha256": "a330adee935ffc70f7a34794e353d7ef6243e721c0650793fe442f73aaa2d815"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "gstack-upgrade",
+      "author": "garrytan/gstack contributors",
+      "license": "MIT",
+      "source": "https://github.com/garrytan/gstack",
+      "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+      "upstream_path": "upgrade",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "1f4fd7034a70b5fcff7cf3536053270702b862cf3398066fcfa4bdbc9f8d99ba",
+          "published_sha256": "1f4fd7034a70b5fcff7cf3536053270702b862cf3398066fcfa4bdbc9f8d99ba"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d2d1a605a2da2afa87bc0d2ea2952bbe13a57da397c0b67213dd26f34f5e60a3",
+          "published_sha256": "d2d1a605a2da2afa87bc0d2ea2952bbe13a57da397c0b67213dd26f34f5e60a3"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "handoff",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/handoff",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28",
+          "published_sha256": "5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "5f074926b416fee6100a40a9bba9109af6e8b842331101d0cf147e754aff0dc5",
+          "published_sha256": "5f074926b416fee6100a40a9bba9109af6e8b842331101d0cf147e754aff0dc5"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "implement",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/implement",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc",
+          "published_sha256": "8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "bfd79383399bcba08d3789470d8d301548fbce544dc608f3ed08ecf688e4b860",
+          "published_sha256": "bfd79383399bcba08d3789470d8d301548fbce544dc608f3ed08ecf688e4b860"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/improve-codebase-architecture",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1",
+          "published_sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+        },
+        {
+          "path": "HTML-REPORT.md",
+          "source_sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
+          "published_sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "7f56f1ddbdec147b6f7ebc92c549d9ad98d846c5abe208e4857da14df2589c8b",
+          "published_sha256": "7f56f1ddbdec147b6f7ebc92c549d9ad98d846c5abe208e4857da14df2589c8b"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "prototype",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/prototype",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc",
+          "published_sha256": "5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+        },
+        {
+          "path": "LOGIC.md",
+          "source_sha256": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
+          "published_sha256": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+          "published_sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3"
+        },
+        {
+          "path": "UI.md",
+          "source_sha256": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3",
+          "published_sha256": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "research",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/research",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d",
+          "published_sha256": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
+          "published_sha256": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939",
+          "published_sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+        },
+        {
+          "path": "domain.md",
+          "source_sha256": "edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca",
+          "published_sha256": "edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca"
+        },
+        {
+          "path": "issue-tracker-github.md",
+          "source_sha256": "afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325",
+          "published_sha256": "afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325"
+        },
+        {
+          "path": "issue-tracker-gitlab.md",
+          "source_sha256": "ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6",
+          "published_sha256": "ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6"
+        },
+        {
+          "path": "issue-tracker-local.md",
+          "source_sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+          "published_sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "6d45ac98243520ad673bad8078fd77eefd6a817d2a36023963b2a00096571ec3",
+          "published_sha256": "6d45ac98243520ad673bad8078fd77eefd6a817d2a36023963b2a00096571ec3"
+        },
+        {
+          "path": "triage-labels.md",
+          "source_sha256": "4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d",
+          "published_sha256": "4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "tdd",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/tdd",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b",
+          "published_sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+        },
+        {
+          "path": "mocking.md",
+          "source_sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+          "published_sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "2d5668fce898d46729595b79b1ac06f6d8382d621f95650f85323a289f661ce7",
+          "published_sha256": "2d5668fce898d46729595b79b1ac06f6d8382d621f95650f85323a289f661ce7"
+        },
+        {
+          "path": "tests.md",
+          "source_sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
+          "published_sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "teach",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/teach",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f",
+          "published_sha256": "5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f"
+        },
+        {
+          "path": "GLOSSARY-FORMAT.md",
+          "source_sha256": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
+          "published_sha256": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210"
+        },
+        {
+          "path": "LEARNING-RECORD-FORMAT.md",
+          "source_sha256": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+          "published_sha256": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052"
+        },
+        {
+          "path": "MISSION-FORMAT.md",
+          "source_sha256": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
+          "published_sha256": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418"
+        },
+        {
+          "path": "RESOURCES-FORMAT.md",
+          "source_sha256": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec",
+          "published_sha256": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "0d67ddd65ac13c0cc6d5b78091c037584234e87f5aae07725b0ef92c31d3e292",
+          "published_sha256": "0d67ddd65ac13c0cc6d5b78091c037584234e87f5aae07725b0ef92c31d3e292"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "to-questionnaire",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/to-questionnaire",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2",
+          "published_sha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "f6f8227600d4ccf60ac4f39a27baea1d5a73bbcca3864e11a9e3b3c0ef3e077f",
+          "published_sha256": "f6f8227600d4ccf60ac4f39a27baea1d5a73bbcca3864e11a9e3b3c0ef3e077f"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "to-spec",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/to-spec",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb",
+          "published_sha256": "1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "13c5b992d278aa49f366e6baa8acf76e99e130e7a80ca9b813ff20ff9528e617",
+          "published_sha256": "13c5b992d278aa49f366e6baa8acf76e99e130e7a80ca9b813ff20ff9528e617"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "to-tickets",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/to-tickets",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090",
+          "published_sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "611ff3528bbf210d964c794f1994c0343b03e27be9bacc70794727d1104a7f06",
+          "published_sha256": "611ff3528bbf210d964c794f1994c0343b03e27be9bacc70794727d1104a7f06"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "triage",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/triage",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "AGENT-BRIEF.md",
+          "source_sha256": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f",
+          "published_sha256": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c",
+          "published_sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+        },
+        {
+          "path": "OUT-OF-SCOPE.md",
+          "source_sha256": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d",
+          "published_sha256": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "82916426b26d370aa1e894127ddda4cd51fecb889219608b33854fd5475b2cd0",
+          "published_sha256": "82916426b26d370aa1e894127ddda4cd51fecb889219608b33854fd5475b2cd0"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "wait-what",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/wait-what",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999",
+          "published_sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "3ec28b97e0783fe49ea89f5a016e622396b9ab9c5704916d3a26b52ed9dac01a",
+          "published_sha256": "3ec28b97e0783fe49ea89f5a016e622396b9ab9c5704916d3a26b52ed9dac01a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "wayfinder",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/wayfinder",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073",
+          "published_sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "d6cebf5a9714865037dc3a379d687b19e5c6aeb09e34c708b58e78101e558d99",
+          "published_sha256": "d6cebf5a9714865037dc3a379d687b19e5c6aeb09e34c708b58e78101e558d99"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "wizard",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/engineering/wizard",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83",
+          "published_sha256": "98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+          "published_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+        },
+        {
+          "path": "template.sh",
+          "source_sha256": "33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153",
+          "published_sha256": "33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "name": "writing-for-agents",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "source": "https://github.com/mattpocock/skills",
+      "reference_revision": "49dd158d1076134a641b33efb035946536778336",
+      "upstream_path": "skills/productivity/writing-for-agents",
+      "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b",
+          "published_sha256": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+        },
+        {
+          "path": "SKILL-MECHANICS.md",
+          "source_sha256": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
+          "published_sha256": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+        },
+        {
+          "path": "SKILL.md",
+          "source_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+          "published_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
+        }
+      ],
+      "omitted": []
+    }
+  ],
+  "excluded": [
+    {
+      "name": ".system",
+      "reason": "host-managed platform content"
+    },
+    {
+      "name": "animation-vocabulary",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "codex-primary-runtime",
+      "reason": "host-managed platform content"
+    },
+    {
+      "name": "correct",
+      "reason": "already represented by tracked core/adapter source; no duplicate installed copy"
+    },
+    {
+      "name": "creating-codebase-mem",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "delegate-coding-pilot",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "deslop",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "engineering-gate",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "evaluation-harness",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "finalize-change",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "literature-review",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "literature-search-arxiv",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "literature-search-openalex",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "logging-best-practices",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "no-ai-slop",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "oracle-testing",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "poteto-help",
+      "reason": "already represented by tracked core/adapter source; no duplicate installed copy"
+    },
+    {
+      "name": "poteto-mode",
+      "reason": "already represented by tracked core/adapter source; no duplicate installed copy"
+    },
+    {
+      "name": "resolving-merge-conflicts",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "scienceskillscommon",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "setup-pstack",
+      "reason": "already represented by tracked core/adapter source; no duplicate installed copy"
+    },
+    {
+      "name": "thermo-nuclear-code-quality-review",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "thermo-nuclear-review",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "thermos",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "updating-codebase-mem",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "using-codebase-mem",
+      "reason": "source/license ownership not established; retained locally only"
+    },
+    {
+      "name": "validate-plan",
+      "reason": "source/license ownership not established; retained locally only"
+    }
+  ],
+  "confidential_exclusions": "One private local skill is excluded; its name, paths and contents are intentionally absent.",
+  "plugin_caches": "Not inspected or copied; separate redistribution terms required."
+}

@@ -4,22 +4,6 @@ My working setup for building, debugging, researching, and reviewing with AI age
 
 ## How I work
 
-```mermaid
-flowchart TD
-    Goal[Goal and constraints] --> Context[Inspect the context and define done]
-    Context --> Task{Type of work}
-    Task --> Investigation[Investigate and explain]
-    Task --> Design[Choose an approach and checks]
-    Design --> Change[Make one scoped change]
-    Change --> Verify[Verify the result]
-    Verify -->|Fails| Change
-    Verify -->|Passes| Review[Review the complete work]
-    Review --> Result[Deliver the result and evidence]
-    Investigation --> Result
-    Result -. Recurring mistake .-> Correct[Prevent it with structure, types or tests]
-    Correct -.-> Context
-```
-
 - Ground decisions in the project and the user's goal.
 - Use one main workflow per task, with specialists for distinct risks.
 - Keep coupled changes with one owner and preserve unrelated work.

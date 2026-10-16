@@ -2,15 +2,15 @@
 
 Validated with the installed Codex CLI 0.162.1 on Windows and PowerShell 7. Source is pinned to the original pstack v0.15.25 commit in the lockfile.
 
-- Assembled package: exactly four entry skills, five internal playbooks, explicit-only Codex policy metadata, exact upstream license in each installed entry, and no dangling local Markdown links.
+- Assembled package: exactly five entry skills, five internal playbooks, explicit-only Codex policy metadata, exact upstream license in each installed entry, and no dangling local Markdown links.
 - Shared core: static check rejects Codex/Cursor invocation, tool, and path assumptions.
 - Retained owner closure: 18 directly linked local reference files resolve across eight designated owners. File availability is not runtime driver proof.
-- Original provenance: all 37 locked source files match their downloaded SHA-256 hashes.
+- Original provenance: all 39 locked source files match their downloaded SHA-256 hashes.
 - Windows fixtures: 20 assertions pass, covering help/preview without writes, scoped installation/retirement, repeat-install refusal without mutation, exact rollback, repeat rollback, later-edit conflict protection, all three tier mappings, idempotent selection, spaced paths, explicit effort arguments, invalid-tier rejection, profile conflicts, base model/provider/security preservation, and unrelated-project isolation.
 - Review regressions: hidden files added or modified after installation block rollback and survive unchanged; required owner links into a retirement directory are rejected before any installation or backup mutation. All three cases reproduced the original defects in isolated Windows fixtures before the fixes and pass afterward. Tree hashes include hidden files, and retained-reference safety checks also apply when Python optimizations are enabled.
 - Installed CLI configuration: a synthetic home passes each named profile through the supported runtime prompt-input parser. Malformed profile TOML is rejected, proving that parser reads the named file. Separately, app-server `config/read` confirms the explicit CLI override gives medium/high/xhigh while preserving the synthetic existing model and approval/sandbox settings. `app-server` does not itself accept `--profile`, so the probe uses these distinct checks.
-- PowerShell scripts parse; the bundled Codex skill validator accepts all four assembled entrypoints.
-- Live local installation: four entry directories installed, nine allowlisted gstack directories backed up externally, and 96 other skill entry files verified unchanged. All 54 inventoried original gstack entry hashes match in their active or backed-up locations. Rollback preview reports no conflicts.
+- PowerShell scripts parse; the bundled Codex skill validator accepts all five assembled entrypoints.
+- Live local installation: five entry directories installed, nine allowlisted gstack directories backed up externally, and 96 other skill entry files verified unchanged. All 54 inventoried original gstack entry hashes match in their active or backed-up locations. Rollback preview reports no conflicts.
 
 Initial installation and fixture validation used no model turns. No tier was chosen during installation; tier selection is a separate local step. Default model/provider/security configuration was not edited.
 
@@ -26,6 +26,18 @@ Fixtures, diagnostic outputs, machine bindings, and transaction manifests stay l
 
 ## Overview and documentation checks
 
-Local links in the README, requirements, credits, and supporting documentation resolve. GitHub's Markdown API generated HTML containing the Mermaid block without a reported Markdown error. A Mermaid parser was not present in the checked runtimes, and the hidden-browser launcher was unavailable; client-side diagram parsing and SVG rendering remain unverified. No dependency was installed to perform this check.
+Local links in the README, requirements, credits, complete skill-source index and supporting documentation resolve. The README workflow diagram was removed at the user's request. Earlier Markdown checks did not establish client-side Mermaid rendering; that check is no longer relevant to the current README.
 
 Desktop skill-picker visibility remains unverified. The documented desktop route and the user check needed to confirm it are in [installation](installation.md).
+
+## Source library and Comment Sicko integration
+
+The source library validator checks 69 directories, all 241 published source hashes, 207 license/notice/provenance files, 27 recorded non-confidential exclusions, deduplication and local Markdown closure. Compiled browser runtimes, host-managed content, plugin caches, private content and ownership-uncertain skills are excluded. This is source coverage, not portable runtime proof.
+
+Six isolated local Git tests cover exact changed-file scope, traversal/unchanged/vendor/generated/non-code rejection, staged plus unstaged diff pinning, untracked code inclusion, legal text retention, review/change authority metadata, and zero file mutation. Static policy checks cover the strict deletion baseline, five keep categories, safety-suppression flags, one rejected-report retry and behavioral proof. These tests do not measure LLM judgment or prove a fresh independent reviewer ran. The shared policy and no-comments wrapper are linked from the three code-change playbooks and the mode adapter. No additional model turns, benchmarks or paid evaluation matrix were run.
+
+The earlier fresh CLI smoke covered the original four entries only; no-comments was added afterward and receives static/fixture coverage. Desktop discovery of all five remains unverified.
+
+The reference-only pstack catalog lists 54 pinned definitions with descriptions, status and source fingerprints. Each downloaded definition matched the pinned tree's Git blob before catalog generation. Static validation checks catalog count, source URLs, fingerprints, distinct coverage statuses, five adapted entries and the no-install boundary. The catalog does not register skills or change the installation. Adopted pins, catalog references and future last-checked upstream heads are distinguished in the update process; no scheduler was created.
+
+A sequential Comment Sicko policy pass on newly authored Python helpers/tests removed five redundant module docstrings; no protected comments or code behavior were changed, and there were no MUST KILL findings. No independent reviewer or child run is claimed. The source snapshot preserves two upstream trailing-whitespace lines in gstack-plan-tune/SKILL.md; owned files pass the whitespace check separately. Publication scanning covered all 524 staged source files with no credential, private-marker, personal-path or private-state findings.

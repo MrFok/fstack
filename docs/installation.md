@@ -15,6 +15,9 @@ python ./scripts/validate.py ./local/package-review --owner-root "$env:USERPROFI
 & ./tests/hidden-rollback-fixtures.ps1
 & ./tests/retirement-closure-fixtures.ps1
 python ./tests/config-probe.py
+python ./scripts/validate_library.py
+python ./scripts/validate_catalog.py
+python ./tests/comment_scope_test.py
 ```
 
 Python is used only for static/fixture checks, with its standard library. The fixture script accepts `-FixtureRoot` when a sandbox redirects its temporary directory outside permitted roots. It leaves synthetic fixtures for inspection; paths are printed locally. The config probe reads a synthetic CLI configuration through app-server stdio and sends no model requests.
@@ -26,9 +29,9 @@ Preview the exact install/retirement plan, then apply it within the user's autho
 & ./adapters/windows/Install-Pstack.ps1 -Apply
 ```
 
-The installer requires the retained owners in [owners.json](../adapters/codex/owners.json), installs four explicit-only entry skills, and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It never edits `config.toml`, existing model/provider configuration, authentication, or security settings. It retains browser/design runtime and all other skills. Installation prints the rollback manifest path. Re-running a completed install is a safe refusal; a reviewed update uses rollback then reinstallation.
+The installer requires the retained owners in [owners.json](../adapters/codex/owners.json), installs five explicit-only entry skills, and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It never edits `config.toml`, existing model/provider configuration, authentication, or security settings. It retains browser/design runtime and all other skills. Installation prints the rollback manifest path. Re-running a completed install is a safe refusal; a reviewed update uses rollback then reinstallation.
 
-The four entries are `$setup-pstack`, `$poteto-mode`, `$poteto-help`, and `$correct`. Help explains without starting work. Setup asks which tier to select:
+The five entries are `$setup-pstack`, `$poteto-mode`, `$poteto-help`, `$correct`, and `$no-comments`. Help explains without starting work. Setup asks which tier to select:
 
 | Tier | Reasoning effort |
 |---|---|
@@ -48,11 +51,11 @@ Then invoke `$poteto-help` for an explanation, or `$poteto-mode` with the task a
 
 ## Desktop use
 
-The current [official skill documentation](https://learn.chatgpt.com/docs/build-skills) describes a Skills sidebar and `@` skill selection in the ChatGPT desktop app. Open Skills and look for `setup-pstack`, `poteto-mode`, `poteto-help`, and `correct`; then type `@` in the composer to select the needed skill. The documented CLI/IDE route is `/skills` or `$`, so do not assume the same picker syntax across surfaces.
+The current [official skill documentation](https://learn.chatgpt.com/docs/build-skills) describes a Skills sidebar and `@` skill selection in the ChatGPT desktop app. Open Skills and look for `setup-pstack`, `poteto-mode`, `poteto-help`, `correct`, and `no-comments`; then type `@` in the composer to select the needed skill. The documented CLI/IDE route is `/skills` or `$`, so do not assume the same picker syntax across surfaces.
 
 Keep the existing desktop model. If its effort control offers High, select High to match this harness's medium tier. Available controls depend on the client and model; see the [official subagent and reasoning guidance](https://learn.chatgpt.com/docs/agent-configuration/subagents). The CLI profile and setup helper do not switch desktop effort or prove the value used by an existing conversation.
 
-Desktop visibility has not been checked on this installation. Native UI inspection is unavailable in the current execution environment, so the user must confirm the four entries in Skills/the composer picker. This check requires no submitted prompt or model turn. If they are absent, report the missing entries before assuming desktop activation.
+Desktop visibility has not been checked on this installation. Native UI inspection is unavailable in the current execution environment, so the user must confirm the five entries in Skills/the composer picker. This check requires no submitted prompt or model turn. If they are absent, report the missing entries before assuming desktop activation.
 
 ## Reversal and updates
 

@@ -6,7 +6,8 @@ $repository = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..'))
 $output = [IO.Path]::GetFullPath($OutputDirectory)
 if (Test-Path -LiteralPath $output) { throw "Build destination already exists: $output" }
 New-Item -ItemType Directory -Path $output -Force | Out-Null
-foreach ($name in @('setup-pstack','poteto-mode','poteto-help','correct')) {
+$names = @(Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/entrypoints.json') -Raw | ConvertFrom-Json)
+foreach ($name in $names) {
     Copy-Item -LiteralPath (Join-Path $repository "adapters/codex/skills/$name") -Destination (Join-Path $output $name) -Recurse
 }
 Copy-Item -LiteralPath (Join-Path $repository 'core') -Destination (Join-Path $output 'poteto-mode/core') -Recurse

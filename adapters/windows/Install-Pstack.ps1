@@ -15,7 +15,7 @@ if (-not $IsWindows) { throw 'Only the Windows adapter is implemented.' }
 $repository = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..'))
 $targetHome = Get-PstackCodexHome $CodexHome
 $skillRoot = Join-Path $targetHome 'skills'
-$names = @('setup-pstack','poteto-mode','poteto-help','correct')
+$names = @(Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/entrypoints.json') -Raw | ConvertFrom-Json)
 $retired = (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'retirement-plan.json') -Raw | ConvertFrom-Json).directories
 $owners = Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/owners.json') -Raw | ConvertFrom-Json
 $bindings = [ordered]@{schemaVersion=1; owners=[ordered]@{}}

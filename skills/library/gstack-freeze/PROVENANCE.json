@@ -1,0 +1,9 @@
+{
+  "name": "gstack-freeze",
+  "author": "garrytan/gstack contributors",
+  "license": "MIT",
+  "source": "https://github.com/garrytan/gstack",
+  "reference_revision": "c7ae63201ab193a7dc7fb7e0d81238645111ffac",
+  "upstream_path": "freeze",
+  "copy": "installed local snapshot; may contain local adaptations; UTF-8/LF normalized"
+}

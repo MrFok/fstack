@@ -37,7 +37,7 @@ Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'help writes nothing'
 $null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'preview writes nothing'
 $install = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply
-Check ($install.installed.Count -eq 4 -and $install.retired.Count -eq 9) 'scoped install and retirement'
+Check ($install.installed.Count -eq 5 -and $install.retired.Count -eq 9) 'scoped install and retirement'
 $postInstall = Get-PstackTreeHash $targetHome
 $rejected=$false
 try { $null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply } catch { $rejected=$_.Exception.Message -like '*already installed*' }

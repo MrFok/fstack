@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = {"setup-pstack", "poteto-mode", "poteto-help", "correct"}
+NAMES = set(json.loads((ROOT / "adapters/codex/entrypoints.json").read_text(encoding="utf-8-sig")))
 
 
 def local_links(path):
@@ -45,7 +45,8 @@ def validate_owners(owner_root):
 
 def validate(package, owner_root=None):
     skills = list(package.rglob("SKILL.md"))
-    assert {p.parent.name for p in skills} == NAMES and len(skills) == 4, "Exactly four registered entrypoints required"
+    assert NAMES == {"setup-pstack", "poteto-mode", "poteto-help", "correct", "no-comments"}
+    assert {p.parent.name for p in skills} == NAMES and len(skills) == len(NAMES), "Exactly the declared entrypoints required"
     for skill in skills:
         text = skill.read_text(encoding="utf-8-sig")
         assert text.startswith("---\n"), f"Missing frontmatter: {skill}"
@@ -64,7 +65,7 @@ def validate(package, owner_root=None):
     lock = json.loads((ROOT / "upstream.lock.json").read_text(encoding="utf-8-sig"))
     assert lock["revision"] == "99743e9c151c8537cbbf1f98bb38f34ef3368453"
     assert lock["version"] == "0.15.25" and lock["author"] == "Lauren Tan"
-    assert len(lock["files"]) == 37 and all(re.fullmatch(r"[0-9a-f]{64}", f["sha256"]) for f in lock["files"])
+    assert len(lock["files"]) == 39 and all(re.fullmatch(r"[0-9a-f]{64}", f["sha256"]) for f in lock["files"])
     owner_count = validate_owners(owner_root) if owner_root else 0
     return {"skills": len(skills), "playbooks": 5, "retained_reference_files": owner_count, "model_calls": 0}
 

@@ -23,6 +23,8 @@ For substantial work, track the chosen playbook's steps with the host plan tool,
 
 Read [shared principles](core/principles.md), then apply only what changes a decision for this task.
 
+Before final review of scoped code changes, invoke the [no-comments pass](../no-comments/SKILL.md). Follow its shared strict policy and host dispatch; a review-only request produces findings without edits. Use the repository's `scripts/comment_scope.py` when available to pin explicit changed-code paths without altering them. If it is unavailable in an installed-only context, pin the same evidence with read-only Git/file tools and report that choice.
+
 Existing user/repository instructions and authorization govern actions. This skill grants no permission to send messages, publish, open PRs, merge, deploy, change models/providers, read private history, or change security settings. Reuse authorization already given. Keep the chosen effort fixed; do not escalate automatically.
 
 Report the result, consequential choices, checks actually run, and remaining gaps. Label measured facts, inferences, and untested claims accurately. Keep prose direct and comments limited to verified constraints or contracts.

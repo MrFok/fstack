@@ -4,7 +4,7 @@ Status: preinstallation inspection and scoped retirement plan. Installation evid
 
 ## Boundaries
 
-Use Lauren Tan's original [pstack in cursor/plugins](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack). The entry points are `setup-pstack`, `poteto-mode`, `poteto-help`, and `correct`. The original revision, license, and selected source hashes are recorded in the provenance files.
+Use Lauren Tan's original [pstack in cursor/plugins](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack). The entry points are `setup-pstack`, `poteto-mode`, `poteto-help`, `correct`, and `no-comments`. The original revision, license, and selected source hashes are recorded in the provenance files.
 
 The shared repository should contain sanitized core skills, upstream provenance, Windows scripts, fixtures, and update/rollback instructions. It must not contain a copy of the user's Codex home or working agreement. Resolve the user's home and Codex home at runtime; do not commit machine paths. Mac installation is deferred.
 

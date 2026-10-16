@@ -14,7 +14,7 @@ if (Test-Path -LiteralPath $state.statePath) {
     if ($installedState.manifest -ne $manifestPath) { throw 'Installation state belongs to another transaction; no files changed.' }
 }
 foreach ($entry in $state.installed) {
-    if ($entry.name -notin @('setup-pstack','poteto-mode','poteto-help','correct')) { throw 'Invalid installed skill name.' }
+    if ($entry.name -notin @('setup-pstack','poteto-mode','poteto-help','correct','no-comments')) { throw 'Invalid installed skill name.' }
     $path = Assert-PstackChildPath $state.skillRoot (Join-Path $state.skillRoot $entry.name)
     if ((Test-Path -LiteralPath $path) -and (Get-PstackTreeHash $path) -ne $entry.hash) { throw "Rollback conflict; preserve later changes: $path" }
 }

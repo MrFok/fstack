@@ -23,4 +23,6 @@ Keep three records distinct:
 
 Library `PROVENANCE.json` files identify reference revisions for installed local snapshots and explicitly do not assert byte identity with upstream. Published hashes in the inventory identify the actual bundled files.
 
+Before committing, run `python scripts/publication_scan.py --private-markers <local-marker-file>` to inspect the exact index blobs. The scan reports an index fingerprint and fails on prohibited content, symlinks, gitlinks and unmerged entries; staged deletions are absent and renames are checked at their new paths. Working-tree edits do not change those scanned bytes. After committing and before pushing, run the same command with `--revision HEAD` to inspect the resolved committed tree. Keep marker files local and out of Git. A scan is a bounded pattern/marker check, not proof that every possible secret format is detected.
+
 Use the [reference-only catalog](../skills/PSTACK-CATALOG.md) to match a concrete missing capability after checking current owners. Propose a focused review PR only for useful uncovered changes; do not import every upstream addition. Cheap checks precede promotion. Publishing the reviewed revision and applying it on an authorized Windows device are separate steps, each retaining rollback evidence. The catalog is not automatically loaded as a skill.

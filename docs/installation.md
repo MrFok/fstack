@@ -18,6 +18,7 @@ python ./tests/config-probe.py
 python ./scripts/validate_library.py
 python ./scripts/validate_catalog.py
 python ./tests/comment_scope_test.py
+python ./tests/publication_scan_test.py
 ```
 
 Python is used only for static/fixture checks, with its standard library. The fixture script accepts `-FixtureRoot` when a sandbox redirects its temporary directory outside permitted roots. It leaves synthetic fixtures for inspection; paths are printed locally. The config probe reads a synthetic CLI configuration through app-server stdio and sends no model requests.

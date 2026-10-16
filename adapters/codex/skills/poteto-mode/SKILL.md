@@ -23,7 +23,7 @@ For substantial work, track the chosen playbook's steps with the host plan tool,
 
 Read [shared principles](core/principles.md), then apply only what changes a decision for this task.
 
-Before final review of scoped code changes, invoke the [no-comments pass](../no-comments/SKILL.md). Follow its shared strict policy and host dispatch; a review-only request produces findings without edits. Use the repository's `scripts/comment_scope.py` when available to pin explicit changed-code paths without altering them. If it is unavailable in an installed-only context, pin the same evidence with read-only Git/file tools and report that choice.
+Before final review of scoped code changes, invoke the [no-comments pass](../no-comments/SKILL.md). Follow its shared strict policy and host dispatch; a review-only request produces findings without edits. The repository's `scripts/comment_scope.py` supports working-tree changes against HEAD only; use it for explicit dirty code paths when available. For a clean committed change or base-branch comparison, use read-only Git diff/file tools with the requested comparison base and target resolved to exact commits, and report that comparison. Do not pass clean committed files to the working-tree helper or treat its rejection as proof of an empty review. In an installed-only context without the helper, pin equivalent evidence with read-only Git/file tools and report that choice.
 
 Existing user/repository instructions and authorization govern actions. This skill grants no permission to send messages, publish, open PRs, merge, deploy, change models/providers, read private history, or change security settings. Reuse authorization already given. Keep the chosen effort fixed; do not escalate automatically.
 

@@ -23,3 +23,9 @@ PowerShell reads failed in that session; a Node file-read fallback succeeded. Th
 Local tier state, model/provider identity, usage details, and raw runtime artifacts are not part of the shared source. Existing custom roles, models, credentials, permissions, security configuration, browser/design files, and unrelated settings were preserved.
 
 Fixtures, diagnostic outputs, machine bindings, and transaction manifests stay local and outside version control. Re-run the deterministic checks after source or adapter changes; this record does not turn unperformed real-world checks into passes.
+
+## Overview and documentation checks
+
+Local links in the README, requirements, credits, and supporting documentation resolve. GitHub's Markdown API generated HTML containing the Mermaid block without a reported Markdown error. A Mermaid parser was not present in the checked runtimes, and the hidden-browser launcher was unavailable; client-side diagram parsing and SVG rendering remain unverified. No dependency was installed to perform this check.
+
+Desktop skill-picker visibility remains unverified. The documented desktop route and the user check needed to confirm it are in [installation](installation.md).

@@ -46,6 +46,14 @@ After setup, launch from the repository root with your project directory:
 
 Then invoke `$poteto-help` for an explanation, or `$poteto-mode` with the task and an observable definition of done. To select the same effort for a direct CLI invocation, use `codex --profile pstack-medium -c 'model_reasoning_effort="high"' --cd 'C:/path/to/project'`. That command affects the new CLI session; it does not select a desktop setting.
 
+## Desktop use
+
+The current [official skill documentation](https://learn.chatgpt.com/docs/build-skills) describes a Skills sidebar and `@` skill selection in the ChatGPT desktop app. Open Skills and look for `setup-pstack`, `poteto-mode`, `poteto-help`, and `correct`; then type `@` in the composer to select the needed skill. The documented CLI/IDE route is `/skills` or `$`, so do not assume the same picker syntax across surfaces.
+
+Keep the existing desktop model. If its effort control offers High, select High to match this harness's medium tier. Available controls depend on the client and model; see the [official subagent and reasoning guidance](https://learn.chatgpt.com/docs/agent-configuration/subagents). The CLI profile and setup helper do not switch desktop effort or prove the value used by an existing conversation.
+
+Desktop visibility has not been checked on this installation. Native UI inspection is unavailable in the current execution environment, so the user must confirm the four entries in Skills/the composer picker. This check requires no submitted prompt or model turn. If they are absent, report the missing entries before assuming desktop activation.
+
 ## Reversal and updates
 
 Preview and apply a rollback with the printed manifest:

@@ -32,4 +32,6 @@ These libraries remain outside this repository. Installed copies may include loc
 
 The local engineering standards reference cites [Google Engineering Practices](https://google.github.io/eng-practices/). That reference does not establish authorship or licensing of the local skill itself.
 
+For the five unrecorded skills, inspection covered their frontmatter, UI metadata, supporting references, source/package manifests, notices, license files, relevant Git checkout markers, and the global installer source lock. No author/source/license record or Git checkout was found, and the installer lock has no entries for them. Private chat and session history were not used to infer authorship.
+
 Unrecorded provenance is a limitation, not an implied license grant. Verify it before redistributing a retained local skill. No additional local skill source or assets are bundled by this inventory.

@@ -13,3 +13,8 @@ These are reference links, not a verified free-use or license list. Check the cu
 - https://beui.dev/docs/motion-patterns
 - https://cuelume-site.pages.dev/
 - https://www.arlan.me/vault
+- https://ui.shadcn.com/docs
+
+## Preferred live design tuning
+
+For design work, prefer [DialKit](https://www.dialkit.dev/) whenever feasible with the project's stack to tune adjustable visual and motion values. Use its public documentation for current integration details. Commit the chosen values, and keep tuning controls development-only unless intentionally part of the product.

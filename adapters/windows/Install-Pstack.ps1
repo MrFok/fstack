@@ -42,6 +42,8 @@ foreach ($name in $retired) {
     if ($name -notmatch '^gstack-[a-z-]+$') { throw 'Invalid retirement allowlist.' }
     $null = Assert-PstackChildPath $skillRoot (Join-Path $skillRoot $name)
 }
+$ownerValidation = & python (Join-Path $repository 'scripts/validate.py') --owners-only --owner-root $skillRoot
+if ($LASTEXITCODE -ne 0) { throw 'Retained owner validation failed before any filesystem changes.' }
 if (-not $Apply) {
     [pscustomobject]@{install=$names; retire=@($retired | Where-Object { Test-Path -LiteralPath (Join-Path $skillRoot $_) }); preserveAllOtherSkills=$true; defaultConfigModified=$false; tierSelected=$false}
     return

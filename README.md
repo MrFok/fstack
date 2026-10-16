@@ -16,6 +16,8 @@ First validate the source and assemble a package in a new ignored local director
 & ./adapters/windows/Build-Package.ps1 -OutputDirectory ./local/package-review
 python ./scripts/validate.py ./local/package-review --owner-root "$env:USERPROFILE/.codex/skills"
 & ./tests/windows-fixtures.ps1
+& ./tests/hidden-rollback-fixtures.ps1
+& ./tests/retirement-closure-fixtures.ps1
 python ./tests/config-probe.py
 ```
 

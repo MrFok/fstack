@@ -25,7 +25,7 @@ function Assert-PstackChildPath {
 function Get-PstackTreeHash {
     param([string]$Path)
     $resolved = [IO.Path]::GetFullPath($Path).TrimEnd('\','/')
-    $records = @(Get-ChildItem -LiteralPath $resolved -Recurse -File | Sort-Object FullName | ForEach-Object {
+    $records = @(Get-ChildItem -LiteralPath $resolved -Recurse -File -Force | Sort-Object FullName | ForEach-Object {
         $relative = $_.FullName.Substring($resolved.Length + 1).Replace('\','/')
         "$relative`0$((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash)"
     })

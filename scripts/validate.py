@@ -20,6 +20,29 @@ def local_links(path):
         yield (path.parent / target).resolve()
 
 
+def validate_owners(owner_root):
+    checked = set()
+    owners = json.loads((ROOT / "adapters/codex/owners.json").read_text())
+    retired = json.loads((ROOT / "adapters/windows/retirement-plan.json").read_text())["directories"]
+    retired = {name.casefold() for name in retired}
+    queue = [(owner_root / p).resolve() for p in owners.values()]
+    while queue:
+        path = queue.pop()
+        if not path.is_relative_to(owner_root.resolve()):
+            raise ValueError(f"Owner escapes root: {path}")
+        relative = path.relative_to(owner_root.resolve())
+        if not relative.parts or relative.parts[0].casefold() in retired:
+            raise ValueError(f"Required retained reference is scheduled for retirement: {path}")
+        if path in checked:
+            continue
+        if not path.exists():
+            raise ValueError(f"Missing retained dependency: {path}")
+        checked.add(path)
+        if path.suffix == ".md":
+            queue.extend(local_links(path))
+    return len(checked)
+
+
 def validate(package, owner_root=None):
     skills = list(package.rglob("SKILL.md"))
     assert {p.parent.name for p in skills} == NAMES and len(skills) == 4, "Exactly four registered entrypoints required"
@@ -42,25 +65,22 @@ def validate(package, owner_root=None):
     assert lock["revision"] == "99743e9c151c8537cbbf1f98bb38f34ef3368453"
     assert lock["version"] == "0.15.25" and lock["author"] == "Lauren Tan"
     assert len(lock["files"]) == 37 and all(re.fullmatch(r"[0-9a-f]{64}", f["sha256"]) for f in lock["files"])
-    checked = set()
-    if owner_root:
-        owners = json.loads((ROOT / "adapters/codex/owners.json").read_text())
-        queue = [(owner_root / p).resolve() for p in owners.values()]
-        while queue:
-            path = queue.pop()
-            assert path.is_relative_to(owner_root.resolve()), f"Owner escapes root: {path}"
-            if path in checked:
-                continue
-            assert path.exists(), f"Missing retained dependency: {path}"
-            checked.add(path)
-            if path.suffix == ".md":
-                queue.extend(local_links(path))
-    return {"skills": len(skills), "playbooks": 5, "retained_reference_files": len(checked), "model_calls": 0}
+    owner_count = validate_owners(owner_root) if owner_root else 0
+    return {"skills": len(skills), "playbooks": 5, "retained_reference_files": owner_count, "model_calls": 0}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("package", type=Path)
+    parser.add_argument("package", type=Path, nargs="?")
     parser.add_argument("--owner-root", type=Path)
+    parser.add_argument("--owners-only", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(validate(args.package.resolve(), args.owner_root), indent=2))
+    if args.owners_only:
+        if not args.owner_root:
+            parser.error("--owners-only requires --owner-root")
+        result = {"retained_reference_files": validate_owners(args.owner_root.resolve()), "model_calls": 0}
+    else:
+        if not args.package:
+            parser.error("package is required unless --owners-only is selected")
+        result = validate(args.package.resolve(), args.owner_root)
+    print(json.dumps(result, indent=2))

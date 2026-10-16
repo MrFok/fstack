@@ -1,0 +1,10 @@
+{
+  "domain": "domain-modeling/SKILL.md",
+  "design": "codebase-design/SKILL.md",
+  "planning": "engineering-gate/engineering-gate/SKILL.md",
+  "testing": "tdd/SKILL.md",
+  "review": "finalize-change/SKILL.md",
+  "oracle": "oracle-testing/SKILL.md",
+  "investigation": "diagnosing-bugs/SKILL.md",
+  "browser": "gstack-browse/SKILL.md"
+}

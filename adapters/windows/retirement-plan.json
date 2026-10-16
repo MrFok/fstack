@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-scope-validate-closure-before-apply",
+  "skillRoot": "CODEX_HOME/skills",
+  "backupRoot": "outside-active-skill-discovery-and-shared-repository",
+  "directories": [
+    "gstack-autoplan",
+    "gstack-plan-eng-review",
+    "gstack-investigate",
+    "gstack-review",
+    "gstack-spec",
+    "gstack-ship",
+    "gstack-land-and-deploy",
+    "gstack-landing-report",
+    "gstack-setup-deploy"
+  ],
+  "preserveAllOtherPaths": true,
+  "requirements": [
+    "Pinned original upstream source and license verified",
+    "Replacement source closure and retained-owner bindings verified",
+    "Preserved gstack runtime has no mandatory dependency on retired files",
+    "Backup manifest and conflict-aware rollback prepared",
+    "Effective effort configuration verified without model invocations"
+  ]
+}

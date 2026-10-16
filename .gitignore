@@ -1,0 +1,16 @@
+# Local machine evidence and reversible installation snapshots stay private.
+local/
+backups/
+*.local.*
+.env
+.env.*
+auth.json
+auth.*.json
+config.toml
+*.config.toml
+sessions/
+history.jsonl
+logs/
+tmp/
+node_modules/
+__pycache__/

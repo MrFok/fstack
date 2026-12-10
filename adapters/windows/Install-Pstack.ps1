@@ -60,7 +60,7 @@ $transaction = Join-Path $backupBase ((Get-Date -Format 'yyyyMMdd-HHmmss') + '-'
 $stage = Join-Path $transaction 'package'
 New-Item -ItemType Directory -Path $transaction -Force | Out-Null
 $null = & (Join-Path $PSScriptRoot 'Build-Package.ps1') -OutputDirectory $stage
-$bindings | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $stage 'poteto-mode/bindings.local.json') -Encoding UTF8
+$bindings | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $stage 'fstack/bindings.local.json') -Encoding UTF8
 $validation = & python (Join-Path $repository 'scripts/validate.py') $stage --owner-root $skillRoot
 if ($LASTEXITCODE -ne 0) { throw 'Package or retained-owner reference validation failed before skill changes.' }
 $manifestPath = Join-Path $transaction 'manifest.json'

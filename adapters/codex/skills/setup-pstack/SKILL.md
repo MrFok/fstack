@@ -13,7 +13,7 @@ Ask the user which tier to use, preferably through the host question UI. Offer e
 - Medium: high reasoning.
 - Large: xhigh reasoning.
 
-Wait for the choice before writing selection state. Keep all current models, providers, permissions, and security settings. Do not infer a tier from task size or change worker counts. Read [runtime](../poteto-mode/references/runtime.md) to explain what the choice actually affects.
+Wait for the choice before writing selection state. Keep all current models, providers, permissions, and security settings. Do not infer a tier from task size or change worker counts. Read [runtime](../fstack/references/runtime.md) to explain what the choice actually affects.
 
 After selection, run the installed Windows helper `scripts/Select-Tier.ps1 -Tier <small|medium|large>`. It writes only adapter-owned effort profiles and the local tier selection. Inspect its returned paths and report success only after the helper succeeds. An existing file with conflicting content is a conflict, not permission to overwrite it.
 

@@ -6,11 +6,11 @@ This working set comes from the inspected local skill inventory. Usage frequency
 
 | Skill | Purpose |
 |---|---|
-| `poteto-mode` | Choose a workflow and carry the task through its evidence and checks. |
+| `fstack` | Pick one workflow and verify the failure mode that matters. `poteto-mode` is a compatibility alias. |
 | `poteto-help` | Explain the workflow without starting work. |
 | `setup-pstack` | Choose the configured effort tier. |
 | `correct` | Prevent a demonstrated recurring mistake. |
-| `no-comments` | Run the strict scoped Comment Sicko pass before final code review. |
+| `no-comments` | Run a dedicated review of changed comments or suppressions. |
 
 These entry points and the [shared workflows](../docs/workflows.md) are tracked in this repo. Registration and invocation are described in [installation](../docs/installation.md).
 

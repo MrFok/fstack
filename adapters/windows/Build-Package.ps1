@@ -10,7 +10,7 @@ $names = @(Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/entry
 foreach ($name in $names) {
     Copy-Item -LiteralPath (Join-Path $repository "adapters/codex/skills/$name") -Destination (Join-Path $output $name) -Recurse
 }
-Copy-Item -LiteralPath (Join-Path $repository 'core') -Destination (Join-Path $output 'poteto-mode/core') -Recurse
+Copy-Item -LiteralPath (Join-Path $repository 'core') -Destination (Join-Path $output 'fstack/core') -Recurse
 $scripts = Join-Path $output 'setup-pstack/scripts'
 New-Item -ItemType Directory -Path $scripts -Force | Out-Null
 foreach ($name in @('Common.ps1','Select-Tier.ps1','Start-Pstack.ps1')) {

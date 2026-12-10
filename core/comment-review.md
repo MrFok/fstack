@@ -1,6 +1,6 @@
 # Comment Sicko pass
 
-Use this pass on the scoped changed code before final review in a feature, bug fix, or refactor. A review-only request produces findings only. The reviewer never edits files; the change owner applies accepted findings only within an already-authorized code change.
+Use this dedicated pass when comments or suppressions need a closer review. Routine comment inspection belongs in [final acceptance](verification.md#final-acceptance). A review-only request produces findings. The change owner applies accepted fixes within the authorized scope.
 
 ## Scope and dispatch
 

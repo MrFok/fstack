@@ -1,0 +1,1 @@
+For an explicit fstack request or engineering work with a concrete risk involving timeouts, retries, ordering, persisted state, or compatibility across callers, read the installed `fstack/SKILL.md` before selecting a specialist. For localized edits, use normal verification.

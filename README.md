@@ -1,6 +1,8 @@
-# Ricky Fok's harness
+# fstack
 
 My working setup for building, debugging, researching, and reviewing with AI agents. This repo keeps the principles, workflows, and skills I carry across projects.
+
+Use `$fstack` to request the workflow directly. Codex can also select it when a change presents a concrete engineering risk. Routine edits use the normal Codex workflow and a focused check.
 
 ## How I work
 

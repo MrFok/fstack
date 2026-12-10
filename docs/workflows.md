@@ -1,6 +1,6 @@
 # Workflows
 
-Read the [principles](../core/principles.md), then choose one workflow. Reuse its scope and evidence through the task instead of starting a new intake at each stage.
+Use normal Codex verification for straightforward work. For an explicit fstack request or a change with a concrete interface or failure-mode risk, choose one workflow. Reuse its scope and evidence through the task.
 
 | Workflow | Result |
 |---|---|
@@ -13,4 +13,4 @@ Read the [principles](../core/principles.md), then choose one workflow. Reuse it
 
 The [verification contract](../core/verification.md) covers the artifact, health check, user action, observed result, side effects, and cleanup. Report an unavailable driver or missing proof as a gap.
 
-The [Comment Sicko pass](../core/comment-review.md) runs on scoped changed code before final review of a feature, bug fix or refactor. Review-only tasks receive findings without edits. The [pstack comparison](pstack-comparison.md) records the original source, host adaptations and remaining gaps.
+Check changed comments during [final acceptance](../core/verification.md#final-acceptance). The dedicated [comment review](../core/comment-review.md) is available when comments or suppressions need a closer look. The [pstack comparison](pstack-comparison.md) records upstream provenance and the local adaptation.

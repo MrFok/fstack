@@ -9,3 +9,9 @@ Select one supported driver for the actual surface from the execution adapter an
 5. Stop only owned processes, close only owned sessions, and remove only owned fixtures/resources. Preserve unrelated servers, ports, files, and user state.
 
 Report the invocation/journey, artifact, observation and side-effect evidence, cleanup, and any unperformed checks. A fake driver validates an adapter contract only; it does not establish real-app success. Keep sensitive output local and redact reporting. Measurements and paid evaluations require their applicable scope and cost authorization.
+
+## Final acceptance
+
+Use the established acceptance criteria and observations to review the complete scoped diff once. Include relevant staged, unstaged, and new files. Check changed comments in the same inspection. Preserve public contracts and verified external or tooling constraints, and remove narration or redundant explanations. Use the structured final reviewer for substantial changes or a separate specialist for a distinct remaining risk.
+
+Run the original-surface check and the focused failure-mode check when applicable. Reuse valid results and rerun checks invalidated by later edits. Report the observed outcome and any unverified behavior.

@@ -1,0 +1,5 @@
+interface:
+  display_name: fstack
+  short_description: Focused engineering for concrete risks
+policy:
+  allow_implicit_invocation: true

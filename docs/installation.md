@@ -30,9 +30,9 @@ Preview the exact install/retirement plan, then apply it within the user's autho
 & ./adapters/windows/Install-Pstack.ps1 -Apply
 ```
 
-The installer requires the retained owners in [owners.json](../adapters/codex/owners.json), installs five explicit-only entry skills, and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It never edits `config.toml`, existing model/provider configuration, authentication, or security settings. It retains browser/design runtime and all other skills. Installation prints the rollback manifest path. Re-running a completed install is a safe refusal; a reviewed update uses rollback then reinstallation.
+The installer requires the retained owners in [owners.json](../adapters/codex/owners.json) and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It preserves model/provider configuration, authentication, permissions, and other skills. Installation prints the rollback manifest path. A reviewed update uses rollback followed by reinstallation.
 
-The five entries are `$setup-pstack`, `$poteto-mode`, `$poteto-help`, `$correct`, and `$no-comments`. Help explains without starting work. Setup asks which tier to select:
+Use `$fstack` to request the workflow directly. To route by risk before existing specialist skills, add the [short routing rule](../adapters/codex/routing.md) to the applicable `AGENTS.md`. The installer leaves working agreements under the user's control. `$poteto-mode` is an explicit compatibility alias. `$poteto-help`, `$correct`, `$no-comments`, and `$setup-pstack` are explicit helpers. Choose optional effort settings through `$setup-pstack` when you want a separate CLI profile.
 
 | Tier | Reasoning effort |
 |---|---|
@@ -48,15 +48,15 @@ After setup, launch from the repository root with your project directory:
 & ./adapters/windows/Start-Pstack.ps1 -ProjectDirectory 'C:/path/to/project'
 ```
 
-Then invoke `$poteto-help` for an explanation, or `$poteto-mode` with the task and an observable definition of done. To select the same effort for a direct CLI invocation, use `codex --profile pstack-medium -c 'model_reasoning_effort="high"' --cd 'C:/path/to/project'`. That command affects the new CLI session; it does not select a desktop setting.
+Invoke `$poteto-help` for an explanation or `$fstack` with the task and an observable completion criterion. To select the same effort for a direct CLI invocation, use `codex --profile pstack-medium -c 'model_reasoning_effort="high"' --cd 'C:/path/to/project'`. This selects effort for the new CLI session.
 
 ## Desktop use
 
-The current [official skill documentation](https://learn.chatgpt.com/docs/build-skills) describes a Skills sidebar and `@` skill selection in the ChatGPT desktop app. Open Skills and look for `setup-pstack`, `poteto-mode`, `poteto-help`, `correct`, and `no-comments`; then type `@` in the composer to select the needed skill. The documented CLI/IDE route is `/skills` or `$`, so do not assume the same picker syntax across surfaces.
+Open Skills and look for `fstack`. Use `@` in the ChatGPT desktop composer, or `/skills` or `$` in Codex CLI/IDE. Confirm that a fresh chat discovers the intended entry. [Official skill documentation](https://learn.chatgpt.com/docs/build-skills)
 
 Keep the existing desktop model. If its effort control offers High, select High to match this harness's medium tier. Available controls depend on the client and model; see the [official subagent and reasoning guidance](https://learn.chatgpt.com/docs/agent-configuration/subagents). The CLI profile and setup helper do not switch desktop effort or prove the value used by an existing conversation.
 
-Desktop visibility has not been checked on this installation. Native UI inspection is unavailable in the current execution environment, so the user must confirm the five entries in Skills/the composer picker. This check requires no submitted prompt or model turn. If they are absent, report the missing entries before assuming desktop activation.
+The picker confirms discovery. To verify routing, check an actual turn for a read of the installed entry and the matching playbook. A localized edit should complete with its ordinary focused check.
 
 ## Reversal and updates
 

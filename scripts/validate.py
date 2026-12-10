@@ -45,7 +45,7 @@ def validate_owners(owner_root):
 
 def validate(package, owner_root=None):
     skills = list(package.rglob("SKILL.md"))
-    assert NAMES == {"setup-pstack", "poteto-mode", "poteto-help", "correct", "no-comments"}
+    assert NAMES == {"fstack", "setup-pstack", "poteto-mode", "poteto-help", "correct", "no-comments"}
     assert {p.parent.name for p in skills} == NAMES and len(skills) == len(NAMES), "Exactly the declared entrypoints required"
     for skill in skills:
         text = skill.read_text(encoding="utf-8-sig")
@@ -53,12 +53,13 @@ def validate(package, owner_root=None):
         assert f"name: {skill.parent.name}\n" in text
         assert re.search(r"(?m)^description: .+", text)
         metadata = (skill.parent / "agents/openai.yaml").read_text(encoding="utf-8-sig")
-        assert re.search(r"policy:\s+allow_implicit_invocation:\s+false", metadata)
+        implicit = "true" if skill.parent.name == "fstack" else "false"
+        assert re.search(rf"(?m)^  allow_implicit_invocation: {implicit}$", metadata), skill
         assert (skill.parent / "LICENSE").read_bytes() == (ROOT / "LICENSE").read_bytes()
     for path in package.rglob("*.md"):
         for link in local_links(path):
             assert link.exists(), f"Dangling link: {path} -> {link}"
-    assert len(list((package / "poteto-mode/core/playbooks").glob("*.md"))) == 5
+    assert len(list((package / "fstack/core/playbooks").glob("*.md"))) == 5
     for path in (ROOT / "core").rglob("*.md"):
         text = path.read_text(encoding="utf-8-sig")
         assert not re.search(r"Codex|Cursor|CODEX_HOME|\.codex|Task tool|subagent_type|\$poteto", text, re.I), f"Agent-specific core: {path}"

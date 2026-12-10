@@ -37,7 +37,10 @@ Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'help writes nothing'
 $null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'preview writes nothing'
 $install = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply
-Check ($install.installed.Count -eq 5 -and $install.retired.Count -eq 9) 'scoped install and retirement'
+Check ($install.installed.Count -eq 6 -and $install.installed -contains 'fstack' -and $install.retired.Count -eq 9) 'scoped install includes fstack and retires only the allowlist'
+Check ((Get-Content -LiteralPath (Join-Path $skillRoot 'poteto-mode/SKILL.md') -Raw).Contains('../fstack/SKILL.md')) 'legacy entry resolves to fstack'
+$bindings = Get-Content -LiteralPath (Join-Path $skillRoot 'fstack/bindings.local.json') -Raw | ConvertFrom-Json
+Check ($bindings.owners.design -eq (Join-Path $skillRoot 'codebase-design/SKILL.md')) 'fstack resolves the installed design specialist'
 $postInstall = Get-PstackTreeHash $targetHome
 $rejected=$false
 try { $null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply } catch { $rejected=$_.Exception.Message -like '*already installed*' }

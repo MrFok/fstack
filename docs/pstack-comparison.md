@@ -7,7 +7,7 @@ The reference is Lauren Tan's original pstack v0.15.25 at the [pinned revision](
 | Area | Original pstack | This repository |
 |---|---|---|
 | Principles | Dedicated principle skills | Shared core guidance, read as needed |
-| Task routing | Cursor mode, skills and specialist agents | Explicit `poteto-mode` wrapper and five internal playbooks |
+| Task routing | Cursor mode, skills and specialist agents | Selective `fstack` routing and five playbooks. `poteto-mode` resolves to `fstack`. |
 | Investigation, feature, bug fix, refactoring | Detailed playbooks and delegated specialists | Selected playbook steps, retained specialist owners and proportionate local checks |
 | Review | Interrogate, review lenses and lead judgment | Exact-change review playbook; retained review/oracle owners |
 | Comment review | `no-comments` dispatches `comment-sicko`, with structural encoding follow-through | Strict shared policy, explicit wrapper, read-only reviewer, scoped owner fixes and behavioral proof |

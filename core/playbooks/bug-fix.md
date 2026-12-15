@@ -1,8 +1,7 @@
 # Bug fix
 
-1. Use the designated diagnosis owner to reproduce the exact symptom on its original surface. Establish one rerunnable failing signal. If the driver cannot reach the target, name the action, target, reason, and evidence gap; continue independent investigation without claiming reproduction.
-2. Test causal hypotheses against runtime evidence. Instrument only the scoped path when needed. Remove changes motivated by refuted hypotheses. Reuse the same diagnosis evidence in planning and final review.
-3. Name the root mechanism and smallest justified fix. Use the planning/design owner for consequential interface changes and the domain owner for changed terms or state. Keep coupled writes with one owner.
-4. Use the test owner for a cheap behavioral failing test before the fix when a useful seam exists. Preserve the failing-before evidence. If no valid seam exists, state why and keep the original surface check.
-5. Apply the fix, then rerun the original reproduction and relevant regression checks. Preserve passing-after evidence. Follow [verification](../verification.md) for health, action/result, side effects, and cleanup. Wrong-surface or inconclusive results stay unverified.
-6. Remove temporary instrumentation and complete [final acceptance](../verification.md#final-acceptance) with the same reproduction. Report the cause, fix, and observed failing-before and passing-after results.
+1. Reproduce the symptom on its original surface. If reproduction or cause remains unclear, use the diagnosis specialist. When blocked, pursue independent evidence and state what remains unverified.
+2. Test the suspected cause against the failing behavior. Remove temporary instrumentation and discard changes that relied on refuted assumptions.
+3. Use the smallest justified fix. Keep coupled writes with one owner. Consult design or domain guidance only for consequential unresolved choices.
+4. When a behavioral regression test can expose the bug, see it fail before applying the fix. Use the testing specialist if the test design needs it. Otherwise preserve the original reproduction.
+5. Rerun the reproduction and relevant regression checks. Use that evidence in [final acceptance](../verification.md#final-acceptance). Report the cause, fix and observed change.

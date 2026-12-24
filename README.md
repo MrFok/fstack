@@ -1,28 +1,30 @@
 # fstack
 
-My working setup for building, debugging, researching, and reviewing with AI agents. This repo keeps the principles, workflows, and skills I carry across projects.
+One portable setup for Codex and Cursor. Install once to get the full collection. The agent opens individual guides on demand. There is no profile selection, cloud setup or model change.
 
 Use `$fstack` to request the workflow directly. Codex can also select it when a change presents a concrete engineering risk. Routine edits use the normal Codex workflow and a focused check.
 
 ## Give this prompt to your agent
 
 ```text
-Integrate fstack from https://github.com/MrFok/fok-harness into my coding setup.
-Read docs/installation.md and inspect my existing instructions and skills first.
+Install fstack from https://github.com/MrFok/fstack using the full portable
+installer in docs/installation.md. Inspect my current instructions and skills,
+preview the changes, then apply if compatible. Preserve my custom skills,
+credentials, model, permissions and existing project rules. Use local execution.
 
-For Codex on Windows, check the prerequisites, preview the installation and
-apply it if compatible. Ask before moving or replacing any existing skill.
-If the installer doesn't fit my setup, keep a local copy of core/ and use
-core/principles.md as the entry point in my agent's project instructions.
-
-Merge the rule in adapters/codex/routing.md into my instructions once, adapting
-the path to the local entry point. Keep routine edits lightweight. Load one
-playbook when I ask for fstack or a change has a concrete engineering risk.
-Preserve my other instructions, model, permissions and credentials.
-
-Verify that a fresh session can find fstack. Show me how to invoke it, which
-files changed, how to undo the setup and anything you couldn't verify.
+Merge the short routing rule in adapters/codex/routing.md once where appropriate.
+Run doctor, check discovery in a fresh session if available, and verify
+fstack can find tdd, browse and oracle-testing. Distinguish installed guides
+from working external tools. Show me how to invoke, update and undo it.
 ```
+
+## Try it
+
+- “Use fstack to investigate why a retry creates duplicate records.”
+- “Use fstack with tdd to fix this regression.”
+- “Use oracle-testing to derive independent tests from this approved API spec.”
+
+The two discoverable entries are `fstack` and `oracle-testing`. Request a specialist through fstack by name. The [installer](docs/installation.md) also builds a self-contained offline ZIP.
 
 ## How I work
 

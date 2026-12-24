@@ -2,7 +2,7 @@
 
 ## Included in this repository
 
-Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack) informed the shared principles, playbooks, correction workflow, and five entry points. It is [MIT licensed](../LICENSE). The original revision, file hashes, and adaptation notes are in [provenance](../docs/provenance.md) and [upstream.lock.json](../upstream.lock.json).
+Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack) informed the shared principles, playbooks, correction workflow, and the original entry points. It is [MIT licensed](../LICENSE). The original revision, file hashes, and adaptation notes are in [provenance](../docs/provenance.md) and [upstream.lock.json](../upstream.lock.json).
 
 | Included skill or workflow | Original source | Author | License |
 |---|---|---|---|
@@ -14,6 +14,10 @@ Lauren Tan's original [pstack](https://github.com/cursor/plugins/tree/99743e9c15
 | `correct` | [Correct](https://github.com/cursor/plugins/blob/99743e9c151c8537cbbf1f98bb38f34ef3368453/pstack/skills/correct/SKILL.md) | Lauren Tan | MIT |
 
 Local workflow choices and integration changes are maintained for Ricky Fok's harness. Original notices remain with the installed entry files.
+
+## Portable release
+
+The [portable guides](portable/) for engineering preparation, final acceptance and specification-based oracle testing are new fstack workflows. They implement these responsibilities without importing the private-permission snapshots or the unattributed personal oracle skill. The original rows below document the historical library. The release retains license, attribution and provenance files for third-party guides and adjusts relative links to their packaged filenames.
 
 ## Bundled and retained skills
 

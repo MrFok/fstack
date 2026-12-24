@@ -1,8 +1,41 @@
 # Installation and validation
 
-Implemented and tested integration: Codex on Windows with PowerShell 7. Other integrations are not implemented.
+## One full installation
 
-## Codex on Windows
+Use Python 3.10+ with its standard library. From a trusted checkout run the following commands. The first prints a preview. The second applies the same plan. For an offline release replace `scripts/fstack.py` with the path to `fstack.zip` in every command. Run the ZIP directly without unpacking.
+
+```sh
+python scripts/fstack.py install
+python scripts/fstack.py install --apply
+python scripts/fstack.py doctor
+```
+
+The default destination is `~/.agents/skills`, shared by [Codex](https://developers.openai.com/codex/skills/) and [Cursor](https://cursor.com/docs/context/skills). For one project append `--root /path/to/project/.agents/skills` to every command. Install outside the harness checkout when testing discovery. Review user and project skills first. A competing user-level host installation blocks first-time global installation. Prefer a disposable project to test alongside it. Do not keep duplicate active installations with ambiguous precedence.
+
+The installer manages `fstack` and a standalone `oracle-testing`. Existing standalone oracles stay untouched. The portable oracle guide is always reachable inside fstack. All inventory names and aliases resolve through `fstack/catalog.md`. Try “Use fstack with tdd” or “Use fstack with browse”. Guides load on demand. The private-permission snapshots stay out of the release. See [sources](../skills/CREDITS.md). No scripts from third-party guides run at install time. Browser binaries, developer tools, authentication and external services require separate verification.
+
+For automatic routing, merge [the short rule](../adapters/codex/routing.md) once into applicable instructions. Preserve existing project guidance. Refresh the host and check both entries and their paths. Ask for a named guide and check that it actually opens. Test the real tool separately. Doctor compares every managed file to the release and detects edits. It cannot prove host activation or tool availability.
+
+### Upgrade and recovery
+
+Preview and apply `install` again from a new trusted release. `rollback` restores the preceding installation, or removes a first install. `uninstall` removes managed entries from discovery. Both preview unless you add `--apply`. Keep the same root. State and backup directories live beside the target at `.fstack-<skills directory name>`. Keep them out of version control and cloud images. Preserve local edits before upgrading. Unexpected files, links, changed backups or another installation in progress block replacement. If interrupted, inspect the state, backup and live directories before attempting recovery.
+
+### Cursor and experimental remote use
+
+Use the same portable installer locally. For an already approved remote workspace, run it against the remote project's `.agents/skills` directory during setup, then run doctor and check discovery there. Confirm the project's build and test commands work on that machine. Do not copy personal credentials, local state or machine paths. No hosted worker, sync, secrets, network changes or paid runs are configured. See [environment setup](https://cursor.com/docs/cloud-agent/setup). Cursor and remote execution still need live testing.
+
+### Build an offline release
+
+```sh
+python -B -m unittest discover -s tests -p "*_test.py"
+python scripts/fstack.py bundle --output fstack.zip
+```
+
+Use a new output path. Distribute the reviewed archive with its separately verified SHA-256. The included manifest checks consistency only. Run code only from trusted sources.
+
+## Historical Windows migration
+
+Only use this section for a deliberate migration of the old personal Codex layout. The Windows wrapper defaults to the portable installer under the chosen Codex home. The optional legacy switch retains the original retirement and effort tooling.
 
 Use PowerShell 7. The existing Codex CLI must support separate named profile files (0.134.0+; validated locally with 0.162.1). No model, package, provider, authentication, or permission setup is included.
 
@@ -21,16 +54,16 @@ python ./tests/comment_scope_test.py
 python ./tests/publication_scan_test.py
 ```
 
-Python is used only for static/fixture checks, with its standard library. The fixture script accepts `-FixtureRoot` when a sandbox redirects its temporary directory outside permitted roots. It leaves synthetic fixtures for inspection; paths are printed locally. The config probe reads a synthetic CLI configuration through app-server stdio and sends no model requests.
+The legacy path uses Python for static and fixture checks. The fixture script accepts `-FixtureRoot` when a sandbox redirects its temporary directory outside permitted roots. It leaves synthetic fixtures for inspection; paths are printed locally. The config probe reads a synthetic CLI configuration through app-server stdio and sends no model requests.
 
 Preview the exact install/retirement plan, then apply it within the user's authorization:
 
 ```powershell
-& ./adapters/windows/Install-Pstack.ps1
-& ./adapters/windows/Install-Pstack.ps1 -Apply
+& ./adapters/windows/Install-Pstack.ps1 -LegacyMigration
+& ./adapters/windows/Install-Pstack.ps1 -LegacyMigration -Apply
 ```
 
-The installer requires the retained owners in [owners.json](../adapters/codex/owners.json) and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It preserves model/provider configuration, authentication, permissions, and other skills. Installation prints the rollback manifest path. A reviewed update uses rollback followed by reinstallation.
+Only the legacy migration requires the retained owners in [owners.json](../adapters/codex/owners.json) and moves only the nine directories in [retirement-plan.json](../adapters/windows/retirement-plan.json) to an external backup. It preserves model/provider configuration, authentication, permissions, and other skills. Installation prints the rollback manifest path. A reviewed update uses rollback followed by reinstallation.
 
 Use `$fstack` to request the workflow directly. To route by risk before existing specialist skills, add the [short routing rule](../adapters/codex/routing.md) to the applicable `AGENTS.md`. The installer leaves working agreements under the user's control. `$poteto-mode` is an explicit compatibility alias. `$poteto-help`, `$correct`, `$no-comments`, and `$setup-pstack` are explicit helpers. Choose optional effort settings through `$setup-pstack` when you want a separate CLI profile.
 

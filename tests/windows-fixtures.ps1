@@ -34,22 +34,22 @@ $null = & $selector -Help
 $null = & $launcher -Help
 $null = & $installer -Help
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'help writes nothing'
-$null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot
+$null = & $installer -LegacyMigration -CodexHome $targetHome -BackupRoot $backupRoot
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'preview writes nothing'
-$install = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply
+$install = & $installer -LegacyMigration -CodexHome $targetHome -BackupRoot $backupRoot -Apply
 Check ($install.installed.Count -eq 6 -and $install.installed -contains 'fstack' -and $install.retired.Count -eq 9) 'scoped install includes fstack and retires only the allowlist'
 Check ((Get-Content -LiteralPath (Join-Path $skillRoot 'poteto-mode/SKILL.md') -Raw).Contains('../fstack/SKILL.md')) 'legacy entry resolves to fstack'
 $bindings = Get-Content -LiteralPath (Join-Path $skillRoot 'fstack/bindings.local.json') -Raw | ConvertFrom-Json
 Check ($bindings.owners.design -eq (Join-Path $skillRoot 'codebase-design/SKILL.md')) 'fstack resolves the installed design specialist'
 $postInstall = Get-PstackTreeHash $targetHome
 $rejected=$false
-try { $null = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply } catch { $rejected=$_.Exception.Message -like '*already installed*' }
+try { $null = & $installer -LegacyMigration -CodexHome $targetHome -BackupRoot $backupRoot -Apply } catch { $rejected=$_.Exception.Message -like '*already installed*' }
 Check ($rejected -and (Get-PstackTreeHash $targetHome) -eq $postInstall) 'repeat install preserves state'
 $null = & $restore -Manifest $install.manifest -Apply
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'rollback restores exact original tree'
 $null = & $restore -Manifest $install.manifest -Apply
 Check ((Get-PstackTreeHash $targetHome) -eq $baseline) 'repeat rollback is idempotent'
-$install = & $installer -CodexHome $targetHome -BackupRoot $backupRoot -Apply
+$install = & $installer -LegacyMigration -CodexHome $targetHome -BackupRoot $backupRoot -Apply
 $modified=Join-Path $skillRoot 'poteto-help/SKILL.md'
 $original=[IO.File]::ReadAllText($modified)
 [IO.File]::AppendAllText($modified,"`nlater user edit")

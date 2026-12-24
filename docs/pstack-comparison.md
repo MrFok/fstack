@@ -2,7 +2,7 @@
 
 Both projects package engineering guidance and workflows for an agent host. Neither replaces that host's model runtime, permission system, or execution engine. This repository is Ricky Fok's curated working set: a shared core, separate execution adapters, and a source library of shareable installed skills.
 
-The reference is Lauren Tan's original pstack v0.15.25 at the [pinned revision](provenance.md). The implementation here currently supports Windows and Codex. The Mac adapter is deferred.
+The reference is Lauren Tan's original pstack v0.15.25 at the [pinned revision](provenance.md). The table describes the historical Windows implementation. The [portable release](installation.md) adds a shared skills directory, on-demand guides and a standalone oracle workflow. Native macOS and Cursor usage await live validation.
 
 | Area | Original pstack | This repository |
 |---|---|---|

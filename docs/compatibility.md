@@ -1,6 +1,10 @@
 # Compatibility and proof limits
 
-The original source is pstack v0.15.25. The implemented adapter is Codex on Windows with PowerShell 7. The core remains independently readable by other agents. No Cursor or Mac adapter is implemented.
+The [portable installer](installation.md) targets shared skill directories. Windows Codex CLI discovery was exercised. Cursor, macOS, Linux, remote workers and external drivers still need live checks.
+
+## Legacy Windows adapter
+
+The original source is pstack v0.15.25. The historical adapter uses PowerShell 7.
 
 Official [configuration documentation](https://learn.chatgpt.com/docs/config-file/config-advanced) specifies named profile files since Codex 0.134.0. The installed 0.162.1 CLI help confirms that `--profile` overlays `CODEX_HOME/<name>.config.toml`. The local config probe checks named-file parsing with the runtime prompt-input command, then checks each explicit effort override through app-server `config/read` using a synthetic home, existing fake model, and unchanged approval/sandbox settings. App-server does not accept the profile flag itself. The probe never starts a thread or model turn. The launcher supplies an explicit effort override because project/CLI layers can outrank profile values.
 

@@ -3,11 +3,12 @@ param(
     [string]$CodexHome,
     [string]$BackupRoot,
     [switch]$Apply,
+    [switch]$LegacyMigration,
     [switch]$Help
 )
 $ErrorActionPreference = 'Stop'
 if ($Help) {
-    Write-Output 'Install-Pstack.ps1 [-CodexHome path] [-BackupRoot path] [-Apply]. Without Apply, validates and reports the exact scoped plan. No model runs or default config edits.'
+    Write-Output 'Install-Pstack.ps1 [-CodexHome path] [-BackupRoot path] [-Apply]. Use -LegacyMigration only to retire old skills in the historical Windows layout. Defaults to portable installation. Without Apply, validates and reports the exact scoped plan. No model runs or default config edits.'
     return
 }
 . (Join-Path $PSScriptRoot 'Common.ps1')
@@ -18,6 +19,15 @@ $skillRoot = Join-Path $targetHome 'skills'
 $names = @(Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/entrypoints.json') -Raw | ConvertFrom-Json)
 $retired = (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'retirement-plan.json') -Raw | ConvertFrom-Json).directories
 $owners = Get-Content -LiteralPath (Join-Path $repository 'adapters/codex/owners.json') -Raw | ConvertFrom-Json
+if (-not $LegacyMigration) {
+    if ($BackupRoot) { throw 'BackupRoot is only for explicit legacy migration. Portable backups are adjacent to the skills directory.' }
+    Write-Verbose 'Using the full portable installation. Existing skills and configuration are preserved.'
+    $arguments = @('install', '--root', $skillRoot)
+    if ($Apply) { $arguments += '--apply' }
+    & python -B (Join-Path $repository 'scripts/fstack.py') @arguments
+    if ($LASTEXITCODE -ne 0) { throw 'Portable installation failed.' }
+    return
+}
 $bindings = [ordered]@{schemaVersion=1; owners=[ordered]@{}}
 foreach ($owner in $owners.PSObject.Properties) {
     $path = Assert-PstackChildPath $skillRoot (Join-Path $skillRoot $owner.Value)

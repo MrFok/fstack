@@ -23,7 +23,7 @@ foreach ($name in $retired) {
 $baseline = Get-PstackTreeHash $targetHome
 $rejected = $false
 try {
-    $null = & (Join-Path $repository 'adapters/windows/Install-Pstack.ps1') -CodexHome $targetHome -BackupRoot $backupRoot -Apply 2>&1
+    $null = & (Join-Path $repository 'adapters/windows/Install-Pstack.ps1') -LegacyMigration -CodexHome $targetHome -BackupRoot $backupRoot -Apply 2>&1
 } catch { $rejected = $_.Exception.Message -like '*Retained owner validation failed*' }
 $unchanged = (Get-PstackTreeHash $targetHome) -eq $baseline
 $noBackup = -not (Test-Path -LiteralPath $backupRoot)

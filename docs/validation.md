@@ -1,5 +1,11 @@
 # Validation record
 
+## Portable setup
+
+In a clean project on Windows, Codex CLI 0.179.0 returned enabled project paths for fstack and oracle-testing through skills/list. This checked discovery without a model call. The portable fixtures check all inventory guides, owner paths, Markdown links, independent oracle packaging, deterministic ZIP output, conflict handling, updates, failed writes and rollback. See [tests](../tests/portable_test.py). These checks do not establish behavioral quality or live Cursor, remote, browser or cross-platform support.
+
+## Historical Windows runs
+
 Validated with the installed Codex CLI 0.162.1 on Windows and PowerShell 7. Source is pinned to the original pstack v0.15.25 commit in the lockfile.
 
 - Assembled package: exactly five entry skills, five internal playbooks, explicit-only Codex policy metadata, exact upstream license in each installed entry, and no dangling local Markdown links.

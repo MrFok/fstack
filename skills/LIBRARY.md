@@ -2,7 +2,7 @@
 
 This repository bundles installed source snapshots, including supporting references, scripts and source assets. It does not infer usage frequency or claim every driver works on Windows. Instruction text is preserved with UTF-8/LF normalization; source hashes and published hashes are recorded in [inventory.json](inventory.json).
 
-There are 73 skill directories: 24 from Matt Pocock, 45 from garrytan/gstack, one Peter Yang adaptation, one Cursor adaptation, and two local custom skills. Their 250 source files carry 219 accompanying license/permission, notice and provenance files. Five adapted entry points live separately under [the Codex adapter](../adapters/codex/skills/). The Windows installer installs only those five; it does not copy or activate this whole library.
+There are 73 skill directories: 24 from Matt Pocock, 45 from garrytan/gstack, one Peter Yang adaptation, one Cursor adaptation, and two local custom skills. Their 250 source files carry 219 accompanying license/permission, notice and provenance files. The [portable distribution](../docs/installation.md) generates its on-demand catalog from the inventory. The [legacy entry points](../adapters/codex/entrypoints.json) remain separate.
 
 The original sources for 71 directories are MIT licensed. `engineering-gate` and `finalize-change` have user-authorized private-repository copying permission only, with no author attribution, invented upstream source or public license. Their PERMISSION.md files take precedence over any inference from the root pstack license.
 

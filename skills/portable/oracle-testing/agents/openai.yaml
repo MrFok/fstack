@@ -1,0 +1,5 @@
+interface:
+  display_name: Oracle testing
+  short_description: Check observable behavior against a frozen specification
+policy:
+  allow_implicit_invocation: false

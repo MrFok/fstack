@@ -1,6 +1,17 @@
 # Reviewed updates
 
-Updates are deliberate source changes, not unattended installation or a scheduled automation.
+## Portable collection
+
+Keep skill selection stable as workloads change. The [inventory](../skills/inventory.json) locks the reviewed files and revisions. Build the catalog, owner paths and archive from it. Keep the installed collection offline between updates. For a reviewed candidate use a local upstream Git checkout containing both commits and the recorded HTTPS origin.
+
+```sh
+python scripts/refresh_skill.py /path/to/upstream tdd FULL_COMMIT_SHA candidate.patch
+git apply --check candidate.patch
+```
+
+Inspect the proposed source, notices and dependency changes. This command only writes a patch. It regenerates inventory hashes and provenance for compatible file updates. Layout changes, incomplete exports, license changes and overlapping local adaptations require review. Never rehash a modified file merely to pass validation. After adopting a reviewed patch, run the library validator and portable tests, build a fresh archive and check it on a clean host. Use the [installation procedure](installation.md) to update devices.
+
+## Historical Windows adapter and pstack source
 
 1. Create a review branch from the shared repository. Find a candidate commit in the original `cursor/plugins` repository and inspect its `pstack` diff, version, license, and dependency changes. Do not use a community port or execute upstream bootstrap scripts.
 2. Fetch selected original files into ignored local storage. Compare the candidate with the locked originals and each mapped adapted artifact. Expand the file set only when needed to close a real dependency. Preserve MIT attribution and review any license change before updating the pin/hash manifest.

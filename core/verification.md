@@ -12,6 +12,6 @@ Keep sensitive evidence local and redact reports. Measurements and paid evaluati
 
 ## Final acceptance
 
-Review the full scoped diff against the acceptance criteria once, including staged, unstaged and new files. Check changed comments for accuracy and necessity. Preserve contracts and required directives. Add structured review only when a distinct risk remains.
+Review the [complete scoped change](references/version-control.md) against the acceptance criteria once, including new files. Check changed comments for accuracy and necessity. Preserve contracts and required directives. Add structured review only when a distinct risk remains.
 
 Verify the original behavior and relevant failure modes. Reuse valid evidence and repeat checks invalidated by later changes. Report the observed outcome, decisive checks and remaining gaps.
